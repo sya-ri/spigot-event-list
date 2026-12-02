@@ -10,7 +10,7 @@ jobs:
       commit_sha: ${{ steps.commit.outputs.commit_sha }}
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: jdx/mise-action@v5.4.0
+      - uses: jdx/mise-action@v5.5.0
       - run: pnpm install --frozen-lockfile
       - name: Update event list
         run: pnpm --filter @spigot-event-list/downloader run start
