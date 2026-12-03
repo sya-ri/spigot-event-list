@@ -10,7 +10,7 @@
   "dependencies": {
     "@astrojs/react": "7.1.9",
     "@spigot-event-list/catalog": "workspace:*",
-    "astro": "7.4.13",
+    "astro": "7.4.14",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-icons": "5.7.0",
