@@ -9,7 +9,7 @@ workflows:
     '.github/workflows/update-event-list.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/upload-artifact@v7.0.2'
-        - 'crazy-max/ghaction-import-gpg@v7.0.0'
+        - 'crazy-max/ghaction-import-gpg@v7.1.0'
         - 'jdx/mise-action@v5.5.0'
 dependencies:
     'actions/checkout@v7.0.1':
@@ -22,9 +22,9 @@ dependencies:
         commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
         owner_id: 44036562
         repo_id: 192625955
-    'crazy-max/ghaction-import-gpg@v7.0.0':
-        ref: 'v7.0.0'
-        commit: 'sha1-2dc316deee8e90f13e1a351ab510b4d5bc0c82cd'
+    'crazy-max/ghaction-import-gpg@v7.1.0':
+        ref: 'v7.1.0'
+        commit: 'sha1-a5df6135843fedd691afbe38f541d68ee155b7fb'
         owner_id: 1951866
         repo_id: 260488959
     'jdx/mise-action@v5.5.0':
