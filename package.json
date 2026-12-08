@@ -14,7 +14,7 @@
     "format:check": "vp fmt --check"
   },
   "devDependencies": {
-    "@astrojs/compiler-rs": "0.5.3",
+    "@astrojs/compiler-rs": "0.6.0",
     "@spigot-event-list/catalog": "workspace:*",
     "@types/node": "26.6.11",
     "typescript": "7.0.2",
