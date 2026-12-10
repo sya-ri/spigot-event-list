@@ -21,6 +21,6 @@
     "cf": "1.0.0-rc.7",
     "typescript": "7.0.2",
     "vite": "8.4.2",
-    "vite-plus": "1.9.0"
+    "vite-plus": "1.10.0"
   }
 }
