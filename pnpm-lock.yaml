@@ -241,8 +241,8 @@ importers:
         specifier: 1.2.0
         version: 1.2.0
       compressing:
-        specifier: 2.1.5
-        version: 2.1.5
+        specifier: 2.1.6
+        version: 2.1.6
       fast-typed-xml:
         specifier: 0.1.2
         version: 0.1.2
@@ -2029,8 +2029,8 @@ packages:
     resolution: {integrity: sha512-dnN3ibLeoRf2HNC+OlCiNc5d2zxbLJXOtiZUudNFSXZrNSydxcCsSpRzXwfu7BBWCIfHPw+xTayeBvJCP/D8Ng==}
     engines: {node: '>= 18'}
 
-  compressing@2.1.5:
-    resolution: {integrity: sha512-xrqXw4C7jy8egSfXMEU63u4AvzHLEcSNvzALgKMbopH+ycd8FiHblZ02uQhRnIDL3Na65WzDPJN0e9LTikpMig==}
+  compressing@2.1.6:
+    resolution: {integrity: sha512-zdI9vVF5Jt9MkEzE8sD4c54Z8Gf7hfqXMBcOXS42cW2DGRBn+PgDZLslzi9Kp5AteggdJNCECFUivzV8o5lAwQ==}
     engines: {node: '>= 18.0.0'}
 
   convert-source-map@2.0.0:
@@ -4870,7 +4870,7 @@ snapshots:
 
   common-ancestor-path@2.0.0: {}
 
-  compressing@2.1.5:
+  compressing@2.1.6:
     dependencies:
       flushwritable: 1.0.0
       get-ready: 1.0.0
