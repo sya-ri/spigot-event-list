@@ -19,7 +19,7 @@
     "@cloudflare/workers-types": "5.20261207.1",
     "@types/node": "26.6.12",
     "cf": "1.1.0",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vite": "8.4.4",
     "vite-plus": "1.11.0"
   }
