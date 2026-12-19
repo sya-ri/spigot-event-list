@@ -18,7 +18,7 @@
     "@cloudflare/vite-plugin": "2.2.0",
     "@cloudflare/workers-types": "5.20261207.1",
     "@types/node": "26.6.12",
-    "cf": "1.1.0",
+    "cf": "1.2.0",
     "typescript": "7.0.2",
     "vite": "8.4.4",
     "vite-plus": "1.11.0"
