@@ -55,6 +55,34 @@ test("reuse preserves keywords and version-specific edits only with matching evi
   );
 });
 
+test("switching mirrors for the same recorded build preserves undocumented classes only", () => {
+  const previous = { ...base, source: "purpur" as const, javadoc: undefined };
+  const fresh = {
+    ...previous,
+    link: "https://spigot-javadoc.s7a.dev/purpur/26.3/sample/SampleEvent.html",
+    description: { ja: "", en: "" },
+    keywords: undefined,
+  };
+  const build = { previousLabel: "26.3 - #2662", version: "26.3", number: 2662 };
+  const retained = reuseEventMetadata(fresh, previous, build);
+  assert.deepEqual(retained.description, previous.description);
+  assert.deepEqual(retained.keywords, previous.keywords);
+  assert.equal(retained.link, fresh.link);
+  assert.equal(reuseEventMetadata(fresh, previous, { ...build, number: 2663 }).keywords, undefined);
+  assert.equal(
+    reuseEventMetadata(fresh, previous, { ...build, version: "26.4" }).keywords,
+    undefined,
+  );
+  assert.equal(
+    reuseEventMetadata({ ...fresh, javadoc: "New summary" }, previous, build).keywords,
+    undefined,
+  );
+  assert.equal(
+    reuseEventMetadata({ ...fresh, href: "other/SampleEvent.html" }, previous, build).keywords,
+    undefined,
+  );
+});
+
 test("switching equivalent versioned Paper references preserves review without class prose", () => {
   const previous = {
     ...base,

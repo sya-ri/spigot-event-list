@@ -4,8 +4,8 @@ export const hasLocalizedDescription = (value: string | undefined, lang: string)
   Boolean(value?.trim() && (lang !== "ja" || /[\u3040-\u30ff\u3400-\u9fff]/.test(value)));
 
 // Whitespace differences from Javadoc HTML must not discard an editorial review.
-// Without a class summary, reuse metadata only for the same reference URL,
-// including equivalent official/mirror URLs for the same versioned Paper page.
+// Without a class summary, the reference URL is the default evidence. A latest
+// refresh can additionally verify the exact source build across a URL change.
 const normalizedJavadoc = (event: EventType) => {
   let text = event.javadoc?.replace(/\s+/g, "") ?? "";
   // Older snapshots included the same deprecation notice twice in the summary.
@@ -33,8 +33,22 @@ export const eventEvidenceKey = (event: EventType) =>
         : event.link),
   ]);
 
-export const reuseEventMetadata = (event: EventType, previous?: EventType): EventType => {
-  if (!previous || eventEvidenceKey(event) !== eventEvidenceKey(previous)) return event;
+export const reuseEventMetadata = (
+  event: EventType,
+  previous?: EventType,
+  build?: { previousLabel?: string; version: string; number: number | null },
+): EventType => {
+  if (!previous) return event;
+  const sameUndocumentedClass =
+    !previous.javadoc &&
+    !event.javadoc &&
+    previous.source === event.source &&
+    previous.href === event.href &&
+    build?.number != null &&
+    build.number > 0 &&
+    build.previousLabel === `${build.version} - #${build.number}`;
+  if (!sameUndocumentedClass && eventEvidenceKey(event) !== eventEvidenceKey(previous))
+    return event;
   return {
     ...event,
     description: Object.fromEntries(

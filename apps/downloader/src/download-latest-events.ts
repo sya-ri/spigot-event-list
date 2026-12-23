@@ -87,14 +87,27 @@ const downloadLatestEvents = async (
       events[key] = event;
     }
   }
-  if (!options.mirrorDirectoryBySourceName) {
+  const latest = !options.mirrorDirectoryBySourceName;
+  const previous = latest ? await readLatestServerVersions().catch(() => null) : null;
+  if (latest) {
     await verifyNewMirrorLinks(sources, events, lastEvents);
   }
   for (const [key, event] of Object.entries(events)) {
-    events[key] = reuseEventMetadata(event, lastEvents[key]);
+    const name = sourceNames[event.source];
+    const source = javadocs[name];
+    events[key] = reuseEventMetadata(
+      event,
+      lastEvents[key],
+      source && previous
+        ? {
+            previousLabel: previous[name],
+            version: source.versionLabel,
+            number: source.buildNumber,
+          }
+        : undefined,
+    );
   }
-  if (javadocs.Paper && !options.mirrorDirectoryBySourceName) {
-    const previous = await readLatestServerVersions().catch(() => null);
+  if (javadocs.Paper && latest) {
     await reuseUnchangedPaperEvents(
       javadocs.Paper,
       previous?.Paper,
