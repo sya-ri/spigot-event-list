@@ -28,7 +28,7 @@
       },
       "href": "net/md_5/bungee/api/event/AsyncEvent.html",
       "javadoc": "Represents an event which depends on the result of asynchronous operations.",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/AsyncEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/AsyncEvent.java",
       "name": "AsyncEvent",
       "source": "bungee"
     },
@@ -57,7 +57,7 @@
       },
       "href": "net/md_5/bungee/api/event/ChatEvent.html",
       "javadoc": "Event called when a player sends a message to a server.",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/ChatEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/ChatEvent.java",
       "name": "ChatEvent",
       "source": "bungee"
     },
@@ -85,7 +85,7 @@
       },
       "href": "net/md_5/bungee/api/event/ClientConnectEvent.html",
       "javadoc": "Event called to represent an initial client connection. Note: This event is called at an early stage of every connection, handling should be fast.",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/ClientConnectEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/ClientConnectEvent.java",
       "name": "ClientConnectEvent",
       "source": "bungee"
     },
@@ -259,7 +259,7 @@
       },
       "href": "net/md_5/bungee/api/event/CustomClickEvent.html",
       "javadoc": "Called after a ProxiedPlayer runs a custom action from a chat event or form submission.",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/CustomClickEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/CustomClickEvent.java",
       "name": "CustomClickEvent",
       "source": "bungee"
     },
@@ -320,7 +320,7 @@
       "abstract": true,
       "href": "net/md_5/bungee/api/plugin/Event.html",
       "javadoc": "Dummy class which all callable events must extend.",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/plugin/Event.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/plugin/Event.java",
       "name": "Event",
       "source": "bungee"
     },
@@ -472,7 +472,7 @@
       },
       "href": "net/md_5/bungee/api/event/LoginEvent.html",
       "javadoc": "Event called to represent a player logging in.",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/LoginEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/LoginEvent.java",
       "name": "LoginEvent",
       "source": "bungee"
     },
@@ -532,7 +532,7 @@
       },
       "href": "net/md_5/bungee/api/event/PermissionCheckEvent.html",
       "javadoc": "Called when the permission of a CommandSender is checked.",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/PermissionCheckEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/PermissionCheckEvent.java",
       "name": "PermissionCheckEvent",
       "source": "bungee"
     },
@@ -763,7 +763,7 @@
       },
       "href": "net/md_5/bungee/api/event/PlayerConfigurationEvent.html",
       "javadoc": "Called at an appropriate time during the player's configuration phase. This event will be called at an unspecified time when the player is in the configuration phase, usually towards the end of that phase but always prior to the completion of that phase.",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/PlayerConfigurationEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/PlayerConfigurationEvent.java",
       "name": "PlayerConfigurationEvent",
       "source": "bungee"
     },
@@ -822,7 +822,7 @@
       },
       "href": "net/md_5/bungee/api/event/PlayerDisconnectEvent.html",
       "javadoc": "Called when a player has left the proxy, it is not safe to call any methods that perform an action on the passed player instance.",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/PlayerDisconnectEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/PlayerDisconnectEvent.java",
       "name": "PlayerDisconnectEvent",
       "source": "bungee"
     },
@@ -969,7 +969,7 @@
       },
       "href": "net/md_5/bungee/api/event/PlayerHandshakeEvent.html",
       "javadoc": "Event called to represent a player first making their presence and username known.",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/PlayerHandshakeEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/PlayerHandshakeEvent.java",
       "name": "PlayerHandshakeEvent",
       "source": "bungee"
     },
@@ -1084,7 +1084,7 @@
       },
       "href": "net/md_5/bungee/api/event/PluginMessageEvent.html",
       "javadoc": "Event called when a plugin message is sent to the client or server.",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/PluginMessageEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/PluginMessageEvent.java",
       "name": "PluginMessageEvent",
       "source": "bungee"
     },
@@ -1177,7 +1177,7 @@
       },
       "href": "net/md_5/bungee/api/event/PostLoginEvent.html",
       "javadoc": "Event called as soon as a connection has a ProxiedPlayer and is ready to be connected to a server.",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/PostLoginEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/PostLoginEvent.java",
       "name": "PostLoginEvent",
       "source": "bungee"
     },
@@ -1240,7 +1240,7 @@
       },
       "href": "net/md_5/bungee/api/event/PreLoginEvent.html",
       "javadoc": "Event called to represent a player first making their presence and username known. This will NOT contain many attributes relating to the player which are filled in after authentication with Mojang's servers. Examples of attributes which are not available include their UUID.",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/PreLoginEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/PreLoginEvent.java",
       "name": "PreLoginEvent",
       "source": "bungee"
     },
@@ -1361,7 +1361,7 @@
       },
       "href": "net/md_5/bungee/api/event/ProxyPingEvent.html",
       "javadoc": "Called when the proxy is queried for status from the server list.",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/ProxyPingEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/ProxyPingEvent.java",
       "name": "ProxyPingEvent",
       "source": "bungee"
     },
@@ -1477,7 +1477,7 @@
       },
       "href": "net/md_5/bungee/api/event/ProxyReloadEvent.html",
       "javadoc": "Called when somebody reloads BungeeCord",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/ProxyReloadEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/ProxyReloadEvent.java",
       "name": "ProxyReloadEvent",
       "source": "bungee"
     },
@@ -1591,7 +1591,7 @@
       },
       "href": "net/md_5/bungee/api/event/ServerConnectedEvent.html",
       "javadoc": "Not to be confused with ServerConnectEvent, this event is called once a connection to a server is fully operational, and is about to hand over control of the session to the player. It is useful if you wish to send information to the server before the player logs in.",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/ServerConnectedEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/ServerConnectedEvent.java",
       "name": "ServerConnectedEvent",
       "source": "bungee"
     },
@@ -1653,7 +1653,7 @@
       },
       "href": "net/md_5/bungee/api/event/ServerConnectEvent.html",
       "javadoc": "Called when deciding to connect to a server. At the time when this event is called, no connection has actually been made. Cancelling the event will ensure that the connection does not proceed and can be useful to prevent certain players from accessing certain servers.",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/ServerConnectEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/ServerConnectEvent.java",
       "name": "ServerConnectEvent",
       "source": "bungee"
     },
@@ -1685,7 +1685,7 @@
       },
       "href": "net/md_5/bungee/api/event/ServerDisconnectEvent.html",
       "javadoc": "Called when the player is disconnected from a server, for example during server switching. If the player is kicked from a server, ServerKickEvent will be called instead.",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/ServerDisconnectEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/ServerDisconnectEvent.java",
       "name": "ServerDisconnectEvent",
       "source": "bungee"
     },
@@ -1714,7 +1714,7 @@
       },
       "href": "net/md_5/bungee/api/event/ServerKickEvent.html",
       "javadoc": "Represents a player getting kicked from a server.",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/ServerKickEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/ServerKickEvent.java",
       "name": "ServerKickEvent",
       "source": "bungee"
     },
@@ -1901,6 +1901,31 @@
     },
     {
       "description": {
+        "en": "Called when the server the player is connected to sends server links.",
+        "ja": "プレイヤーが接続しているサーバーがサーバーリンクを送信したときに呼び出されます。"
+      },
+      "href": "net/md_5/bungee/api/event/ServerSendServerLinksEvent.html",
+      "javadoc": "Called when the server the player is connected to sends server links.",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/ServerSendServerLinksEvent.java",
+      "name": "ServerSendServerLinksEvent",
+      "source": "bungee",
+      "keywords": {
+        "en": [
+          "server link delivery",
+          "server link transmission",
+          "server link send event",
+          "links from the connected server"
+        ],
+        "ja": [
+          "サーバーリンク送信",
+          "サーバーリンク送出",
+          "サーバーリンク送信イベント",
+          "接続先からのリンク送信"
+        ]
+      }
+    },
+    {
+      "description": {
         "en": "Called when a player changes servers.",
         "ja": "プレイヤーが接続先のサーバーを変更した時に呼び出される。"
       },
@@ -1925,7 +1950,7 @@
       },
       "href": "net/md_5/bungee/api/event/ServerSwitchEvent.html",
       "javadoc": "Called when a player has changed servers.",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/ServerSwitchEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/ServerSwitchEvent.java",
       "name": "ServerSwitchEvent",
       "source": "bungee"
     },
@@ -1984,7 +2009,7 @@
       },
       "href": "net/md_5/bungee/api/event/SettingsChangedEvent.html",
       "javadoc": "Called after a ProxiedPlayer changed one or more of the following (client-side) settings: View distance Locale Displayed skin parts Chat visibility Chat colors Main hand side (left or right)",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/SettingsChangedEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/SettingsChangedEvent.java",
       "name": "SettingsChangedEvent",
       "source": "bungee"
     },
@@ -2015,7 +2040,7 @@
       },
       "href": "net/md_5/bungee/api/event/TabCompleteEvent.html",
       "javadoc": "Event called when a player uses tab completion.",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/TabCompleteEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/TabCompleteEvent.java",
       "name": "TabCompleteEvent",
       "source": "bungee"
     },
@@ -2076,7 +2101,7 @@
       },
       "href": "net/md_5/bungee/api/event/TabCompleteResponseEvent.html",
       "javadoc": "Event called when a backend server sends a response to a player asking to tab-complete a chat message or command. Note that this is not called when BungeeCord or a plugin responds to a tab-complete request. Use TabCompleteEvent for that.",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/TabCompleteResponseEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/TabCompleteResponseEvent.java",
       "name": "TabCompleteResponseEvent",
       "source": "bungee"
     },
@@ -2107,7 +2132,7 @@
       "abstract": true,
       "href": "net/md_5/bungee/api/event/TargetedEvent.html",
       "javadoc": "An event which occurs in the communication between two nodes.",
-      "link": "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/event/TargetedEvent.html",
+      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/TargetedEvent.java",
       "name": "TargetedEvent",
       "source": "bungee"
     }
