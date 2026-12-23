@@ -1,59 +1,57 @@
 import SourceType from "@spigot-event-list/catalog/types/source-type";
+import type EventType from "@spigot-event-list/catalog/types/event-type";
+import { toSourceFromRelease } from "../discover-source-releases.ts";
+import { loadBungeeEvents } from "./bungee-events.ts";
 import {
   createPaperLocation,
   createPurpurReleaseLocation,
-  createSpigotLocation,
+  resolveSpigotJavadoc,
   type JavadocLocation,
 } from "./server-javadoc-resolver.ts";
 import {
-  bungeeBuildNumber,
-  bungeeVersion,
+  bungeeRelease,
   paperBuildNumber,
   paperVersion,
   purpurReleaseBuildNumber,
   purpurReleaseVersion,
   purpurVersion,
-  spigotBuildNumber,
   spigotVersion,
   velocityBuildNumber,
   velocityVersion,
 } from "./source-version.ts";
 
-const normalizeBungeeVersionLabel = (version: string) => version.replace(/-R0\.\d+$/, "");
 const normalizePurpurVersionLabel = (version: string) =>
   version.replace(/\.build\.\d+-stable$/, "");
 
-export type Source = {
-  location: JavadocLocation;
+type SourceVersion = {
   versionLabel: string;
-  javadocUrl: string;
   downloadUrl: string;
-  allClasses: string;
   buildNumber: number | null;
+};
+
+export type JavadocSource = SourceVersion & {
+  location: JavadocLocation;
+  javadocUrl: string;
+  allClasses: string;
   downloadSources: SourceType[];
 };
 
+export type Source =
+  | JavadocSource
+  | (SourceVersion & {
+      loadEvents: (directory: string) => Promise<Record<string, EventType>>;
+    });
+
 const sourceLoaders = {
-  Bungee: () =>
-    bungeeVersion().then(async (version) => ({
-      location: {
-        kind: "artifact",
-        artifact: {
-          groupId: "net.md-5",
-          artifactId: "bungeecord-api",
-          version: version.split("-SNAPSHOT")[0],
-          classifier: "javadoc",
-          isSnapShot: true,
-        },
-        repository: "https://central.sonatype.com/repository/maven-snapshots/",
-      },
-      versionLabel: normalizeBungeeVersionLabel(version.split("-SNAPSHOT")[0]),
-      allClasses: "allclasses-index.html",
-      downloadSources: ["bungee"],
-      downloadUrl: "https://ci.md-5.net/job/BungeeCord/lastBuild",
-      javadocUrl: "https://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/",
-      buildNumber: await bungeeBuildNumber(),
-    })),
+  Bungee: async () => {
+    const { tag, versionLabel, buildNumber } = await bungeeRelease();
+    return {
+      versionLabel,
+      buildNumber,
+      downloadUrl: `https://github.com/SpigotMC/BungeeCord/releases/tag/${tag}`,
+      loadEvents: (directory) => loadBungeeEvents(tag, directory),
+    };
+  },
   Paper: () =>
     paperVersion().then(async (version) => ({
       location: createPaperLocation(version),
@@ -76,16 +74,7 @@ const sourceLoaders = {
         buildNumber: purpurReleaseBuildNumber(releaseVersion),
       }),
     ),
-  Spigot: () =>
-    spigotVersion().then(async (version) => ({
-      location: createSpigotLocation(version),
-      versionLabel: version,
-      allClasses: "allclasses-index.html",
-      downloadSources: ["spigot"],
-      downloadUrl: "",
-      javadocUrl: "https://hub.spigotmc.org/javadocs/spigot/",
-      buildNumber: await spigotBuildNumber(),
-    })),
+  Spigot: () => spigotVersion().then(resolveSpigotJavadoc).then(toSourceFromRelease),
   Velocity: () =>
     velocityVersion().then(async (version) => ({
       location: {

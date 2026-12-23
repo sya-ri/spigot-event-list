@@ -3,7 +3,7 @@ import { access, mkdir, readFile, rm } from "fs/promises";
 import { zip } from "compressing";
 import path from "path";
 import { downloadArtifact } from "./maven.ts";
-import { getSourceType, type Source } from "./sources/sources.ts";
+import { getSourceType, type JavadocSource, type Source } from "./sources/sources.ts";
 import type EventType from "@spigot-event-list/catalog/types/event-type";
 import { load } from "cheerio";
 import type SourceType from "@spigot-event-list/catalog/types/source-type";
@@ -11,8 +11,9 @@ import { createDataPaths } from "@spigot-event-list/catalog/data-paths";
 import { fetchText } from "./http.ts";
 import { reuseEventMetadata } from "./event-metadata.ts";
 import { extractJavadocText } from "./javadoc-text.ts";
+import { reuseUnchangedPaperEvents } from "./sources/paper-event-sources.ts";
 
-const { proxyDataPath, readLatestServerEvents } = createDataPaths(
+const { proxyDataPath, readLatestServerEvents, readLatestServerVersions } = createDataPaths(
   path.resolve(process.cwd(), "../../data"),
 );
 
@@ -63,13 +64,46 @@ const downloadLatestEvents = async (
   sources: Record<string, Source>,
   options: DownloadLatestEventsOptions = {},
 ): Promise<[string[], Record<string, EventType>]> => {
-  const readers = await prepareSourceReaders(sources, options);
+  const javadocs: Record<string, JavadocSource> = {};
+  const loaders = [];
+  for (const [name, source] of Object.entries(sources)) {
+    if ("loadEvents" in source) loaders.push(() => source.loadEvents(javadocPath(name)));
+    else javadocs[name] = source;
+  }
+  const readers = await prepareSourceReaders(javadocs, options);
   const [lang, lastEvents] = await getLastEvents();
-  return [lang, await getLatestEvents(sources, readers, lastEvents, lang, options)];
+  const events = await getJavadocEvents(javadocs, readers, lastEvents, lang, options);
+  const excluded = new Set(await readExcludeEvents());
+  for (const key of excluded) delete events[key];
+  await applyToSources(events, readers);
+  for (const loadEvents of loaders) {
+    for (const [key, event] of Object.entries(await loadEvents())) {
+      if (excluded.has(key)) continue;
+      const previous = lastEvents[key];
+      if (event.deprecate && event.deprecate === previous?.deprecate) {
+        event.deprecateDescription = previous.deprecateDescription;
+      }
+      events[key] = event;
+    }
+  }
+  for (const [key, event] of Object.entries(events)) {
+    events[key] = reuseEventMetadata(event, lastEvents[key]);
+  }
+  if (javadocs.Paper && !options.mirrorDirectoryBySourceName) {
+    const previous = await readLatestServerVersions().catch(() => null);
+    await reuseUnchangedPaperEvents(
+      javadocs.Paper,
+      previous?.Paper,
+      events,
+      lastEvents,
+      javadocPath("PaperSources"),
+    );
+  }
+  return [lang, events];
 };
 
 const prepareSourceReaders = async (
-  sources: Record<string, Source>,
+  sources: Record<string, JavadocSource>,
   options: DownloadLatestEventsOptions,
 ): Promise<Record<string, SourceReader>> => {
   console.info("Download Javadoc:");
@@ -111,8 +145,8 @@ const getLastEvents = async (): Promise<[string[], Record<string, EventType>]> =
   ];
 };
 
-const getLatestEvents = async (
-  sources: Record<string, Source>,
+const getJavadocEvents = async (
+  sources: Record<string, JavadocSource>,
   readers: Record<string, SourceReader>,
   lastEvents: Record<string, EventType>,
   lang: string[],
@@ -157,24 +191,12 @@ const getLatestEvents = async (
       }),
     ),
   );
-  await excludeEvents(events);
-  await applyToSources(events, readers);
-  for (const [key, event] of Object.entries(events)) {
-    events[key] = reuseEventMetadata(event, lastEvents[key]);
-  }
   return events;
 };
 
 const readExcludeEvents = async (): Promise<string[]> => {
   const text = await readFile("../../data/excludeEvents.json", "utf8");
   return JSON.parse(text);
-};
-
-const excludeEvents = async (sources: Record<string, EventType>) => {
-  const events = await readExcludeEvents();
-  events.forEach((eventName) => {
-    delete sources[eventName];
-  });
 };
 
 const applyToSources = (
@@ -303,7 +325,7 @@ const resolveAllClassesBody = async (rootUrl: string, preferred: string) => {
 const prepareSourceReader = async (
   multiProgress: MultiProgress,
   name: string,
-  source: Source,
+  source: JavadocSource,
   mirrorDirectory?: string,
 ): Promise<SourceReader> => {
   if (source.location.kind === "remote") {

@@ -26,15 +26,6 @@ const stableMinecraftVersion = (value: string) => /^\d+(\.\d+){1,2}$/.test(value
 const sortVersionsAsc = (versions: string[]) =>
   [...versions].sort((left, right) => compareVersions(left, right));
 
-type JenkinsApi = {
-  id: string;
-};
-
-const fetchBuildNumberFromJenkins = async (url: string): Promise<number> => {
-  const json = await fetchJson<JenkinsApi>(url);
-  return Number.parseInt(json.id);
-};
-
 type PaperApiVersion = {
   project_id: string;
   project_name: string;
@@ -153,12 +144,21 @@ const fetchVersionsFromMavenMetadata = async (
   );
 };
 
-export const bungeeVersion = async () => {
-  return fetchPomVersion("https://github.com/SpigotMC/BungeeCord/raw/master/pom.xml");
-};
-
-export const bungeeBuildNumber = async () => {
-  return fetchBuildNumberFromJenkins("https://ci.md-5.net/job/BungeeCord/lastBuild/api/json/");
+export const bungeeRelease = async () => {
+  const { tag_name: tag } = await fetchJson<{ tag_name: string }>(
+    "https://api.github.com/repos/SpigotMC/BungeeCord/releases/latest",
+  );
+  const match = /^build\/b(\d+)$/.exec(tag);
+  if (!match) throw new Error(`Unexpected BungeeCord release tag: ${tag}`);
+  const version = await fetchPomVersion(
+    `https://raw.githubusercontent.com/SpigotMC/BungeeCord/${tag}/pom.xml`,
+  );
+  if (!version) throw new Error(`Missing BungeeCord version for ${tag}`);
+  return {
+    tag,
+    buildNumber: Number(match[1]),
+    versionLabel: version.replace(/(?:-R0\.\d+)?(?:-SNAPSHOT)?$/, ""),
+  };
 };
 
 export const bungeeVersions = async () =>
@@ -215,12 +215,6 @@ export const purpurReleaseVersion = async () =>
 export const purpurReleaseBuildNumber = (version: string) => {
   const matched = version.match(/\.build\.(\d+)(?:-|$)/);
   return matched ? Number.parseInt(matched[1], 10) : 0;
-};
-
-export const spigotBuildNumber = async () => {
-  return fetchBuildNumberFromJenkins(
-    "https://hub.spigotmc.org/jenkins/job/Spigot-RSS/lastBuild/api/json/",
-  );
 };
 
 export const spigotVersions = async () => {
