@@ -13296,11 +13296,6 @@
         "en": "Fires after a registry is loaded with its normal values, allowing plugins to add new objects to the registry.",
         "ja": "レジストリに通常の値が読み込まれた後に発生し、プラグインがそのレジストリに新しいオブジェクトを追加できるようにします。"
       },
-      "href": "io/papermc/paper/registry/event/RegistryComposeEvent.html",
-      "javadoc": "Event object for RegistryEvents.compose(io.papermc.paper.registry.RegistryKey). This event is fired after a registry is loaded with its normal values. It provides a way for plugins to add new objects to the registry.",
-      "link": "https://jd.papermc.io/paper/26.4.1/io/papermc/paper/registry/event/RegistryComposeEvent.html",
-      "name": "RegistryComposeEvent",
-      "source": "paper",
       "keywords": {
         "en": [
           "post-load registry event",
@@ -13314,18 +13309,18 @@
           "独自オブジェクトの登録",
           "標準レジストリの拡張"
         ]
-      }
+      },
+      "href": "io/papermc/paper/registry/event/RegistryComposeEvent.html",
+      "javadoc": "Event object for RegistryEvents.compose(io.papermc.paper.registry.RegistryKey). This event is fired after a registry is loaded with its normal values. It provides a way for plugins to add new objects to the registry.",
+      "link": "https://jd.papermc.io/paper/26.4.1/io/papermc/paper/registry/event/RegistryComposeEvent.html",
+      "name": "RegistryComposeEvent",
+      "source": "paper"
     },
     {
       "description": {
         "en": "Fires just before a specific entry is added to the registry, allowing plugins to modify parts of that entry.",
         "ja": "特定のエントリがレジストリに追加される直前に発火し、プラグインはそのエントリの一部を変更できます。"
       },
-      "href": "io/papermc/paper/registry/event/RegistryEntryAddEvent.html",
-      "javadoc": "Event object for RegistryEvents.entryAdd(io.papermc.paper.registry.RegistryKey). This event is fired right before a specific entry is registered in/added to the registry. It provides a way for plugins to modify parts of this entry.",
-      "link": "https://jd.papermc.io/paper/26.4.1/io/papermc/paper/registry/event/RegistryEntryAddEvent.html",
-      "name": "RegistryEntryAddEvent",
-      "source": "paper",
       "keywords": {
         "en": [
           "registry entry registration hook",
@@ -13339,7 +13334,12 @@
           "レジストリへの項目登録",
           "プラグインによる登録内容の変更"
         ]
-      }
+      },
+      "href": "io/papermc/paper/registry/event/RegistryEntryAddEvent.html",
+      "javadoc": "Event object for RegistryEvents.entryAdd(io.papermc.paper.registry.RegistryKey). This event is fired right before a specific entry is registered in/added to the registry. It provides a way for plugins to modify parts of this entry.",
+      "link": "https://jd.papermc.io/paper/26.4.1/io/papermc/paper/registry/event/RegistryEntryAddEvent.html",
+      "name": "RegistryEntryAddEvent",
+      "source": "paper"
     },
     {
       "description": {
@@ -14022,11 +14022,6 @@
         "en": "Called when the server the player is connected to sends server links.",
         "ja": "プレイヤーが接続しているサーバーがサーバーリンクを送信したときに呼び出されます。"
       },
-      "href": "net/md_5/bungee/api/event/ServerSendServerLinksEvent.html",
-      "javadoc": "Called when the server the player is connected to sends server links.",
-      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/ServerSendServerLinksEvent.html",
-      "name": "ServerSendServerLinksEvent",
-      "source": "bungee",
       "keywords": {
         "en": [
           "server link delivery",
@@ -14040,7 +14035,12 @@
           "サーバーリンク送信イベント",
           "接続先からのリンク送信"
         ]
-      }
+      },
+      "href": "net/md_5/bungee/api/event/ServerSendServerLinksEvent.html",
+      "javadoc": "Called when the server the player is connected to sends server links.",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/ServerSendServerLinksEvent.html",
+      "name": "ServerSendServerLinksEvent",
+      "source": "bungee"
     },
     {
       "description": {
@@ -15183,11 +15183,6 @@
         "en": "Called when a merchant inventory recalculates its trade result, for example after the payment items or selected trade change. It can fire several times for a single action and also fires when the payment slots are emptied, even if the result stays the same.",
         "ja": "支払いアイテムや選択中の取引が変わったときなど、商人のインベントリで取引結果が再計算される際に呼び出されます。1回の操作で複数回呼び出されることがあり、支払いスロットが空になったときにも、結果が変わらなくても呼び出されます。"
       },
-      "href": "io/papermc/paper/event/inventory/TradeResultUpdateEvent.html",
-      "javadoc": "Called when the result of a merchant inventory is recalculated, for example after the payment items or the selected trade change. This may be called several times for a single action, and is also called when the payment slots are emptied, without the result necessarily changing.",
-      "link": "https://jd.papermc.io/paper/26.4.1/io/papermc/paper/event/inventory/TradeResultUpdateEvent.html",
-      "name": "TradeResultUpdateEvent",
-      "source": "paper",
       "keywords": {
         "en": [
           "trade outcome recalculation",
@@ -15201,7 +15196,12 @@
           "交換結果の再評価",
           "取引結果の再判定"
         ]
-      }
+      },
+      "href": "io/papermc/paper/event/inventory/TradeResultUpdateEvent.html",
+      "javadoc": "Called when the result of a merchant inventory is recalculated, for example after the payment items or the selected trade change. This may be called several times for a single action, and is also called when the payment slots are emptied, without the result necessarily changing.",
+      "link": "https://jd.papermc.io/paper/26.4.1/io/papermc/paper/event/inventory/TradeResultUpdateEvent.html",
+      "name": "TradeResultUpdateEvent",
+      "source": "paper"
     },
     {
       "description": {

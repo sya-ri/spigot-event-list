@@ -1904,11 +1904,6 @@
         "en": "Called when the server the player is connected to sends server links.",
         "ja": "プレイヤーが接続しているサーバーがサーバーリンクを送信したときに呼び出されます。"
       },
-      "href": "net/md_5/bungee/api/event/ServerSendServerLinksEvent.html",
-      "javadoc": "Called when the server the player is connected to sends server links.",
-      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/ServerSendServerLinksEvent.html",
-      "name": "ServerSendServerLinksEvent",
-      "source": "bungee",
       "keywords": {
         "en": [
           "server link delivery",
@@ -1922,7 +1917,12 @@
           "サーバーリンク送信イベント",
           "接続先からのリンク送信"
         ]
-      }
+      },
+      "href": "net/md_5/bungee/api/event/ServerSendServerLinksEvent.html",
+      "javadoc": "Called when the server the player is connected to sends server links.",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/ServerSendServerLinksEvent.html",
+      "name": "ServerSendServerLinksEvent",
+      "source": "bungee"
     },
     {
       "description": {
