@@ -116,7 +116,7 @@
       },
       "href": "org/purpurmc/purpur/event/inventory/AnvilTakeResultEvent.html",
       "javadoc": "Called when a player takes the result item out of an anvil",
-      "link": "https://purpurmc.org/javadoc/org/purpurmc/purpur/event/inventory/AnvilTakeResultEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/purpur/26.3/org/purpurmc/purpur/event/inventory/AnvilTakeResultEvent.html",
       "name": "AnvilTakeResultEvent",
       "source": "purpur"
     },
@@ -143,7 +143,7 @@
       },
       "href": "org/purpurmc/purpur/event/inventory/AnvilUpdateResultEvent.html",
       "javadoc": "Called when anvil slots change, triggering the result slot to be updated",
-      "link": "https://purpurmc.org/javadoc/org/purpurmc/purpur/event/inventory/AnvilUpdateResultEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/purpur/26.3/org/purpurmc/purpur/event/inventory/AnvilUpdateResultEvent.html",
       "name": "AnvilUpdateResultEvent",
       "source": "purpur"
     },
@@ -321,7 +321,7 @@
       },
       "href": "net/md_5/bungee/api/event/AsyncEvent.html",
       "javadoc": "Represents an event which depends on the result of asynchronous operations.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/AsyncEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/AsyncEvent.html",
       "name": "AsyncEvent",
       "source": "bungee"
     },
@@ -797,7 +797,7 @@
       },
       "href": "org/purpurmc/purpur/event/entity/BeeFoundFlowerEvent.html",
       "javadoc": "Called when a bee targets a flower",
-      "link": "https://purpurmc.org/javadoc/org/purpurmc/purpur/event/entity/BeeFoundFlowerEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/purpur/26.3/org/purpurmc/purpur/event/entity/BeeFoundFlowerEvent.html",
       "name": "BeeFoundFlowerEvent",
       "source": "purpur"
     },
@@ -826,7 +826,7 @@
       },
       "href": "org/purpurmc/purpur/event/entity/BeeStartedPollinatingEvent.html",
       "javadoc": "Called when a bee starts pollinating",
-      "link": "https://purpurmc.org/javadoc/org/purpurmc/purpur/event/entity/BeeStartedPollinatingEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/purpur/26.3/org/purpurmc/purpur/event/entity/BeeStartedPollinatingEvent.html",
       "name": "BeeStartedPollinatingEvent",
       "source": "purpur"
     },
@@ -855,7 +855,7 @@
       },
       "href": "org/purpurmc/purpur/event/entity/BeeStopPollinatingEvent.html",
       "javadoc": "Called when a bee stops pollinating",
-      "link": "https://purpurmc.org/javadoc/org/purpurmc/purpur/event/entity/BeeStopPollinatingEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/purpur/26.3/org/purpurmc/purpur/event/entity/BeeStopPollinatingEvent.html",
       "name": "BeeStopPollinatingEvent",
       "source": "purpur"
     },
@@ -2284,7 +2284,7 @@
       },
       "href": "net/md_5/bungee/api/event/ChatEvent.html",
       "javadoc": "Event called when a player sends a message to a server.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/ChatEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/ChatEvent.html",
       "name": "ChatEvent",
       "source": "bungee"
     },
@@ -2461,7 +2461,7 @@
       },
       "href": "net/md_5/bungee/api/event/ClientConnectEvent.html",
       "javadoc": "Event called to represent an initial client connection. Note: This event is called at an early stage of every connection, handling should be fast.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/ClientConnectEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/ClientConnectEvent.html",
       "name": "ClientConnectEvent",
       "source": "bungee"
     },
@@ -2521,7 +2521,7 @@
       },
       "href": "com/velocitypowered/api/event/command/CommandExecuteEvent.html",
       "javadoc": "This event is fired when someone executes a command. Velocity will wait for this event to finish firing before trying to handle the command and/or forwarding it to the server.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/command/CommandExecuteEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/command/CommandExecuteEvent.html",
       "name": "CommandExecuteEvent",
       "source": "velocity"
     },
@@ -2612,7 +2612,7 @@
       },
       "href": "com/velocitypowered/api/event/connection/ConnectionHandshakeEvent.html",
       "javadoc": "This event is fired when a handshake is established between a client and the proxy. Velocity will fire this event asynchronously and will not wait for it to complete before handling the connection.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/connection/ConnectionHandshakeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/connection/ConnectionHandshakeEvent.html",
       "name": "ConnectionHandshakeEvent",
       "source": "velocity"
     },
@@ -2639,7 +2639,7 @@
       },
       "href": "com/velocitypowered/api/event/player/CookieReceiveEvent.html",
       "javadoc": "This event is fired when a cookie response from a client is received by the proxy. This usually happens after either a proxy plugin or a backend server requested a cookie. Velocity will wait on this event to finish firing before discarding the received cookie (if handled) or forwarding it to the backend server.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/CookieReceiveEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/CookieReceiveEvent.html",
       "name": "CookieReceiveEvent",
       "source": "velocity"
     },
@@ -2667,7 +2667,7 @@
       },
       "href": "com/velocitypowered/api/event/player/CookieRequestEvent.html",
       "javadoc": "This event is fired when a cookie from a client is requested either by a proxy plugin or by a backend server. Velocity will wait on this event to finish firing before discarding the cookie request (if handled) or forwarding it to the client.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/CookieRequestEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/CookieRequestEvent.html",
       "name": "CookieRequestEvent",
       "source": "velocity"
     },
@@ -2695,7 +2695,7 @@
       },
       "href": "com/velocitypowered/api/event/player/CookieStoreEvent.html",
       "javadoc": "This event is fired when a cookie should be stored on a player's client. This process can be initiated either by a proxy plugin or by a backend server. Velocity will wait on this event to finish firing before discarding the cookie (if handled) or forwarding it to the client so that it can store the cookie.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/CookieStoreEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/CookieStoreEvent.html",
       "name": "CookieStoreEvent",
       "source": "velocity"
     },
@@ -2896,7 +2896,7 @@
       },
       "href": "net/md_5/bungee/api/event/CustomClickEvent.html",
       "javadoc": "Called after a ProxiedPlayer runs a custom action from a chat event or form submission.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/CustomClickEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/CustomClickEvent.html",
       "name": "CustomClickEvent",
       "source": "bungee"
     },
@@ -2927,7 +2927,7 @@
       },
       "href": "com/velocitypowered/api/event/connection/DisconnectEvent.html",
       "javadoc": "This event is fired when a player disconnects from the proxy. This operation can take place when the player disconnects due to normal network activity or when the proxy shuts down. Operations on the provided player, aside from basic data retrieval operations, may behave in undefined ways. Velocity typically fires this event asynchronously and does not wait for a response. However, it will wait for all DisconnectEvents for every player on the proxy to fire successfully before the proxy shuts down. This event is the sole exception to the AwaitingEvent contract.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/connection/DisconnectEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/connection/DisconnectEvent.html",
       "name": "DisconnectEvent",
       "source": "velocity"
     },
@@ -5462,7 +5462,7 @@
       "abstract": true,
       "href": "net/md_5/bungee/api/plugin/Event.html",
       "javadoc": "Dummy class which all callable events must extend.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/plugin/Event.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/plugin/Event.html",
       "name": "Event",
       "source": "bungee"
     },
@@ -5517,7 +5517,7 @@
       },
       "href": "org/purpurmc/purpur/event/ExecuteCommandEvent.html",
       "javadoc": "This event is called whenever someone runs a command",
-      "link": "https://purpurmc.org/javadoc/org/purpurmc/purpur/event/ExecuteCommandEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/purpur/26.3/org/purpurmc/purpur/event/ExecuteCommandEvent.html",
       "name": "ExecuteCommandEvent",
       "source": "purpur"
     },
@@ -5892,7 +5892,7 @@
       },
       "href": "com/velocitypowered/api/event/player/GameProfileRequestEvent.html",
       "javadoc": "This event is fired after the PreLoginEvent in order to set up the game profile for the user. This can be used to configure a custom profile for a user, i.e. skin replacement. Velocity will wait for this event to finish firing before proceeding with the rest of the login process, but you should try to limit the work done in any event that fires during the login process.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/GameProfileRequestEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/GameProfileRequestEvent.html",
       "name": "GameProfileRequestEvent",
       "source": "velocity"
     },
@@ -5950,7 +5950,7 @@
       },
       "href": "org/purpurmc/purpur/event/entity/GoatRamEntityEvent.html",
       "javadoc": "Called when a goat rams an entity",
-      "link": "https://purpurmc.org/javadoc/org/purpurmc/purpur/event/entity/GoatRamEntityEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/purpur/26.3/org/purpurmc/purpur/event/entity/GoatRamEntityEvent.html",
       "name": "GoatRamEntityEvent",
       "source": "purpur"
     },
@@ -5978,7 +5978,7 @@
       },
       "href": "org/purpurmc/purpur/event/inventory/GrindstoneTakeResultEvent.html",
       "javadoc": "Called when a player takes the result item out of a Grindstone",
-      "link": "https://purpurmc.org/javadoc/org/purpurmc/purpur/event/inventory/GrindstoneTakeResultEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/purpur/26.3/org/purpurmc/purpur/event/inventory/GrindstoneTakeResultEvent.html",
       "name": "GrindstoneTakeResultEvent",
       "source": "purpur"
     },
@@ -6700,7 +6700,7 @@
       },
       "href": "com/velocitypowered/api/event/player/KickedFromServerEvent.html",
       "javadoc": "Fired when a player is kicked from a server. You may either allow Velocity to kick the player (with an optional reason override) or redirect the player to a separate server. By default, Velocity will notify the user (if they are already connected to a server) or disconnect them (if they are not on a server and no other servers are available). Velocity will wait on this event to finish firing before taking the specified action.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/KickedFromServerEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/KickedFromServerEvent.html",
       "name": "KickedFromServerEvent",
       "source": "velocity"
     },
@@ -6814,7 +6814,7 @@
       },
       "href": "com/velocitypowered/api/event/proxy/ListenerBoundEvent.html",
       "javadoc": "This event is fired by the proxy after a listener starts accepting connections.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/proxy/ListenerBoundEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/proxy/ListenerBoundEvent.html",
       "name": "ListenerBoundEvent",
       "source": "velocity"
     },
@@ -6845,7 +6845,7 @@
       },
       "href": "com/velocitypowered/api/event/proxy/ListenerCloseEvent.html",
       "javadoc": "This event is fired by the proxy before the proxy stops accepting connections.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/proxy/ListenerCloseEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/proxy/ListenerCloseEvent.html",
       "name": "ListenerCloseEvent",
       "source": "velocity"
     },
@@ -6871,7 +6871,7 @@
       },
       "href": "org/purpurmc/purpur/event/entity/LlamaJoinCaravanEvent.html",
       "javadoc": "Called when a Llama tries to join a caravan. Cancelling the event will not let the Llama join. To prevent future attempts at joining a caravan use Llama.setShouldJoinCaravan(boolean).",
-      "link": "https://purpurmc.org/javadoc/org/purpurmc/purpur/event/entity/LlamaJoinCaravanEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/purpur/26.3/org/purpurmc/purpur/event/entity/LlamaJoinCaravanEvent.html",
       "name": "LlamaJoinCaravanEvent",
       "source": "purpur"
     },
@@ -6898,7 +6898,7 @@
       },
       "href": "org/purpurmc/purpur/event/entity/LlamaLeaveCaravanEvent.html",
       "javadoc": "Called when a Llama leaves a caravan",
-      "link": "https://purpurmc.org/javadoc/org/purpurmc/purpur/event/entity/LlamaLeaveCaravanEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/purpur/26.3/org/purpurmc/purpur/event/entity/LlamaLeaveCaravanEvent.html",
       "name": "LlamaLeaveCaravanEvent",
       "source": "purpur"
     },
@@ -6928,7 +6928,7 @@
       },
       "href": "net/md_5/bungee/api/event/LoginEvent.html",
       "javadoc": "Event called to represent a player logging in.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/LoginEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/LoginEvent.html",
       "name": "LoginEvent",
       "source": "bungee"
     },
@@ -6958,7 +6958,7 @@
       },
       "href": "com/velocitypowered/api/event/connection/LoginEvent.html",
       "javadoc": "This event is fired once the player has been authenticated, but before they connect to a server. Velocity will wait for this event to finish firing before proceeding with the rest of the login process, but you should try to limit the work done in any event that fires during the login process.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/connection/LoginEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/connection/LoginEvent.html",
       "name": "LoginEvent",
       "source": "velocity"
     },
@@ -7185,7 +7185,7 @@
       },
       "href": "net/md_5/bungee/api/event/PermissionCheckEvent.html",
       "javadoc": "Called when the permission of a CommandSender is checked.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/PermissionCheckEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/PermissionCheckEvent.html",
       "name": "PermissionCheckEvent",
       "source": "bungee"
     },
@@ -7216,7 +7216,7 @@
       },
       "href": "com/velocitypowered/api/event/permission/PermissionsSetupEvent.html",
       "javadoc": "Called when a PermissionSubject's permissions are being setup. This event is typically called for the ConsoleCommandSource and any Players who join the proxy. This event is only called once per subject, on initialisation. Velocity will wait for this event to finish firing before proceeding further with server startup (for the console command source) and logins (for players) but it is strongly recommended to minimize the amount of work that must be done in this event.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/permission/PermissionsSetupEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/permission/PermissionsSetupEvent.html",
       "name": "PermissionsSetupEvent",
       "source": "velocity"
     },
@@ -7495,7 +7495,7 @@
         ]
       },
       "href": "org/purpurmc/purpur/event/PlayerAFKEvent.html",
-      "link": "https://purpurmc.org/javadoc/org/purpurmc/purpur/event/PlayerAFKEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/purpur/26.3/org/purpurmc/purpur/event/PlayerAFKEvent.html",
       "name": "PlayerAFKEvent",
       "source": "purpur"
     },
@@ -7671,7 +7671,7 @@
       },
       "href": "com/velocitypowered/api/event/command/PlayerAvailableCommandsEvent.html",
       "javadoc": "Allows plugins to modify the packet indicating commands available on the server to a Minecraft 1.13+ client. The given RootCommandNode is mutable. Velocity will wait for this event to finish firing before sending the list of available commands to the client.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/command/PlayerAvailableCommandsEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/command/PlayerAvailableCommandsEvent.html",
       "name": "PlayerAvailableCommandsEvent",
       "source": "velocity"
     },
@@ -7789,7 +7789,7 @@
       },
       "href": "org/purpurmc/purpur/event/player/PlayerBookTooLargeEvent.html",
       "javadoc": "Called when a player tries to bypass book limitations",
-      "link": "https://purpurmc.org/javadoc/org/purpurmc/purpur/event/player/PlayerBookTooLargeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/purpur/26.3/org/purpurmc/purpur/event/player/PlayerBookTooLargeEvent.html",
       "name": "PlayerBookTooLargeEvent",
       "source": "purpur"
     },
@@ -8108,7 +8108,7 @@
       },
       "href": "com/velocitypowered/api/event/player/PlayerChannelRegisterEvent.html",
       "javadoc": "This event is fired when a client (Player) sends a plugin message through the register channel. Velocity will not wait on this event to finish firing.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/PlayerChannelRegisterEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/PlayerChannelRegisterEvent.html",
       "name": "PlayerChannelRegisterEvent",
       "source": "velocity"
     },
@@ -8137,7 +8137,7 @@
       },
       "href": "com/velocitypowered/api/event/player/PlayerChannelUnregisterEvent.html",
       "javadoc": "This event is fired when a client (Player) sends a plugin message through the unregister channel. Velocity will not wait on this event to finish firing.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/PlayerChannelUnregisterEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/PlayerChannelUnregisterEvent.html",
       "name": "PlayerChannelUnregisterEvent",
       "source": "velocity"
     },
@@ -8200,7 +8200,7 @@
       },
       "href": "com/velocitypowered/api/event/player/PlayerChatEvent.html",
       "javadoc": "This event is fired when a player types in a chat message. Velocity will wait on this event to finish firing before forwarding it to the server, if the result allows it.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/PlayerChatEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/PlayerChatEvent.html",
       "name": "PlayerChatEvent",
       "source": "velocity"
     },
@@ -8265,7 +8265,7 @@
       },
       "href": "com/velocitypowered/api/event/player/PlayerChooseInitialServerEvent.html",
       "javadoc": "Fired when a player has finished the login process, and we need to choose the first server to connect to. Velocity will wait on this event to finish firing before initiating the connection but you should try to limit the work done in this event. Failures will be handled by KickedFromServerEvent as normal.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/PlayerChooseInitialServerEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/PlayerChooseInitialServerEvent.html",
       "name": "PlayerChooseInitialServerEvent",
       "source": "velocity"
     },
@@ -8345,7 +8345,7 @@
       },
       "href": "com/velocitypowered/api/event/player/PlayerClientBrandEvent.html",
       "javadoc": "Fired when a Player sends the minecraft:brand plugin message. Velocity will not wait on the result of this event.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/PlayerClientBrandEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/PlayerClientBrandEvent.html",
       "name": "PlayerClientBrandEvent",
       "source": "velocity"
     },
@@ -8521,7 +8521,7 @@
       },
       "href": "net/md_5/bungee/api/event/PlayerConfigurationEvent.html",
       "javadoc": "Called at an appropriate time during the player's configuration phase. This event will be called at an unspecified time when the player is in the configuration phase, usually towards the end of that phase but always prior to the completion of that phase.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/PlayerConfigurationEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/PlayerConfigurationEvent.html",
       "name": "PlayerConfigurationEvent",
       "source": "bungee"
     },
@@ -8551,7 +8551,7 @@
       },
       "href": "com/velocitypowered/api/event/player/configuration/PlayerConfigurationEvent.html",
       "javadoc": "This event is executed when a player entered the configuration state and can be configured by Velocity. Velocity will wait for this event before continuing/ending the configuration state.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/configuration/PlayerConfigurationEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/configuration/PlayerConfigurationEvent.html",
       "name": "PlayerConfigurationEvent",
       "source": "velocity"
     },
@@ -8820,7 +8820,7 @@
       },
       "href": "net/md_5/bungee/api/event/PlayerDisconnectEvent.html",
       "javadoc": "Called when a player has left the proxy, it is not safe to call any methods that perform an action on the passed player instance.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/PlayerDisconnectEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/PlayerDisconnectEvent.html",
       "name": "PlayerDisconnectEvent",
       "source": "bungee"
     },
@@ -8962,7 +8962,7 @@
       },
       "href": "com/velocitypowered/api/event/player/configuration/PlayerEnterConfigurationEvent.html",
       "javadoc": "This event is executed when a player is about to enter the configuration state. It is not called for the initial configuration of a player after login. Velocity will wait for this event before asking the client to enter configuration state. However due to backend server being unable to keep the connection alive during state changes, Velocity will only wait for a maximum of 5 seconds.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/configuration/PlayerEnterConfigurationEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/configuration/PlayerEnterConfigurationEvent.html",
       "name": "PlayerEnterConfigurationEvent",
       "source": "velocity"
     },
@@ -8990,7 +8990,7 @@
       },
       "href": "com/velocitypowered/api/event/player/configuration/PlayerEnteredConfigurationEvent.html",
       "javadoc": "This event is executed when a player has entered the configuration state. From this moment on, until the PlayerFinishedConfigurationEvent is executed, the InboundConnection.getProtocolState() method is guaranteed to return ProtocolState.CONFIGURATION.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/configuration/PlayerEnteredConfigurationEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/configuration/PlayerEnteredConfigurationEvent.html",
       "name": "PlayerEnteredConfigurationEvent",
       "source": "velocity"
     },
@@ -9134,7 +9134,7 @@
       },
       "href": "com/velocitypowered/api/event/player/configuration/PlayerFinishConfigurationEvent.html",
       "javadoc": "This event is executed when a player is about to finish the configuration state. Velocity will wait for this event before asking the client to finish the configuration state. However due to backend server being unable to keep the connection alive during state changes, Velocity will only wait for a maximum of 5 seconds. If you need to hold a player in configuration state, use the PlayerConfigurationEvent.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/configuration/PlayerFinishConfigurationEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/configuration/PlayerFinishConfigurationEvent.html",
       "name": "PlayerFinishConfigurationEvent",
       "source": "velocity"
     },
@@ -9164,7 +9164,7 @@
       },
       "href": "com/velocitypowered/api/event/player/configuration/PlayerFinishedConfigurationEvent.html",
       "javadoc": "This event is executed when a player has finished the configuration state. From this moment on, the InboundConnection.getProtocolState() method will return ProtocolState.PLAY.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/configuration/PlayerFinishedConfigurationEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/configuration/PlayerFinishedConfigurationEvent.html",
       "name": "PlayerFinishedConfigurationEvent",
       "source": "velocity"
     },
@@ -9281,7 +9281,7 @@
       },
       "href": "net/md_5/bungee/api/event/PlayerHandshakeEvent.html",
       "javadoc": "Event called to represent a player first making their presence and username known.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/PlayerHandshakeEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/PlayerHandshakeEvent.html",
       "name": "PlayerHandshakeEvent",
       "source": "bungee"
     },
@@ -10161,7 +10161,7 @@
       },
       "href": "com/velocitypowered/api/event/player/PlayerModInfoEvent.html",
       "javadoc": "This event is fired when a Forge client sends its mods to the proxy while connecting to a server. Velocity will not wait on this event to finish firing.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/PlayerModInfoEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/PlayerModInfoEvent.html",
       "name": "PlayerModInfoEvent",
       "source": "velocity"
     },
@@ -10832,7 +10832,7 @@
       },
       "href": "com/velocitypowered/api/event/player/PlayerResourcePackStatusEvent.html",
       "javadoc": "This event is fired when the status of a resource pack sent to the player by the server is changed. Depending on the result of this event (which Velocity will wait until completely fired), the player may be kicked from the server.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/PlayerResourcePackStatusEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/PlayerResourcePackStatusEvent.html",
       "name": "PlayerResourcePackStatusEvent",
       "source": "velocity"
     },
@@ -10950,7 +10950,7 @@
         ]
       },
       "href": "org/purpurmc/purpur/event/PlayerSetSpawnerTypeWithEggEvent.html",
-      "link": "https://purpurmc.org/javadoc/org/purpurmc/purpur/event/PlayerSetSpawnerTypeWithEggEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/purpur/26.3/org/purpurmc/purpur/event/PlayerSetSpawnerTypeWithEggEvent.html",
       "name": "PlayerSetSpawnerTypeWithEggEvent",
       "source": "purpur"
     },
@@ -11007,7 +11007,7 @@
       },
       "href": "com/velocitypowered/api/event/player/PlayerSettingsChangedEvent.html",
       "javadoc": "This event is fired when the client sends new client settings for the player. This event can and typically will be fired multiple times per connection. Velocity will not wait on this event to finish firing.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/PlayerSettingsChangedEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/PlayerSettingsChangedEvent.html",
       "name": "PlayerSettingsChangedEvent",
       "source": "velocity"
     },
@@ -11034,7 +11034,7 @@
         ]
       },
       "href": "org/purpurmc/purpur/event/PlayerSetTrialSpawnerTypeWithEggEvent.html",
-      "link": "https://purpurmc.org/javadoc/org/purpurmc/purpur/event/PlayerSetTrialSpawnerTypeWithEggEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/purpur/26.3/org/purpurmc/purpur/event/PlayerSetTrialSpawnerTypeWithEggEvent.html",
       "name": "PlayerSetTrialSpawnerTypeWithEggEvent",
       "source": "purpur"
     },
@@ -11980,7 +11980,7 @@
       },
       "href": "net/md_5/bungee/api/event/PluginMessageEvent.html",
       "javadoc": "Event called when a plugin message is sent to the client or server.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/PluginMessageEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/PluginMessageEvent.html",
       "name": "PluginMessageEvent",
       "source": "bungee"
     },
@@ -12011,7 +12011,7 @@
       },
       "href": "com/velocitypowered/api/event/connection/PluginMessageEvent.html",
       "javadoc": "This event is fired when a plugin message is sent to the proxy, either from a client (Player) or a server (ServerConnection). Velocity will wait on this event to finish firing before discarding the sent plugin message (if handled) or forwarding it to the server.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/connection/PluginMessageEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/connection/PluginMessageEvent.html",
       "name": "PluginMessageEvent",
       "source": "velocity"
     },
@@ -12071,7 +12071,7 @@
       },
       "href": "com/velocitypowered/api/event/command/PostCommandInvocationEvent.html",
       "javadoc": "This event is fired when velocity executed a command. This event is called after the event is handled. Commands can be cancelled or forwarded to backend servers in CommandExecuteEvent. This will prevent firing this event.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/command/PostCommandInvocationEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/command/PostCommandInvocationEvent.html",
       "name": "PostCommandInvocationEvent",
       "source": "velocity"
     },
@@ -12102,7 +12102,7 @@
       },
       "href": "net/md_5/bungee/api/event/PostLoginEvent.html",
       "javadoc": "Event called as soon as a connection has a ProxiedPlayer and is ready to be connected to a server.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/PostLoginEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/PostLoginEvent.html",
       "name": "PostLoginEvent",
       "source": "bungee"
     },
@@ -12133,7 +12133,7 @@
       },
       "href": "com/velocitypowered/api/event/connection/PostLoginEvent.html",
       "javadoc": "This event is fired once the player has been fully initialized and is about to connect to their first server. Velocity will wait for this event to finish firing before it fires PlayerChooseInitialServerEvent with any default servers specified in the configuration, but you should try to limit the work done in any event that fires during the login process.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/connection/PostLoginEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/connection/PostLoginEvent.html",
       "name": "PostLoginEvent",
       "source": "velocity"
     },
@@ -12191,7 +12191,7 @@
       },
       "href": "org/purpurmc/purpur/event/PreBlockExplodeEvent.html",
       "javadoc": "Called before a block's explosion is processed",
-      "link": "https://purpurmc.org/javadoc/org/purpurmc/purpur/event/PreBlockExplodeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/purpur/26.3/org/purpurmc/purpur/event/PreBlockExplodeEvent.html",
       "name": "PreBlockExplodeEvent",
       "source": "purpur"
     },
@@ -12255,7 +12255,7 @@
       },
       "href": "org/purpurmc/purpur/event/entity/PreEntityExplodeEvent.html",
       "javadoc": "Called before an entity's explosion is processed",
-      "link": "https://purpurmc.org/javadoc/org/purpurmc/purpur/event/entity/PreEntityExplodeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/purpur/26.3/org/purpurmc/purpur/event/entity/PreEntityExplodeEvent.html",
       "name": "PreEntityExplodeEvent",
       "source": "purpur"
     },
@@ -12316,7 +12316,7 @@
       },
       "href": "net/md_5/bungee/api/event/PreLoginEvent.html",
       "javadoc": "Event called to represent a player first making their presence and username known. This will NOT contain many attributes relating to the player which are filled in after authentication with Mojang's servers. Examples of attributes which are not available include their UUID.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/PreLoginEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/PreLoginEvent.html",
       "name": "PreLoginEvent",
       "source": "bungee"
     },
@@ -12344,7 +12344,7 @@
       },
       "href": "com/velocitypowered/api/event/connection/PreLoginEvent.html",
       "javadoc": "This event is fired when a player has initiated a connection with the proxy but before the proxy authenticates the player with Mojang or before the player's proxy connection is fully established (for offline mode). Velocity will wait for this event to finish firing before proceeding further with the login process, but you should try to limit the work done in any event that fires during the login process. As of Velocity 3.1.0, you may cast the InboundConnection to a LoginPhaseConnection to allow a proxy plugin to send login plugin messages to the client.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/connection/PreLoginEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/connection/PreLoginEvent.html",
       "name": "PreLoginEvent",
       "source": "velocity"
     },
@@ -12729,7 +12729,7 @@
       },
       "href": "com/velocitypowered/api/event/connection/PreTransferEvent.html",
       "javadoc": "This event is executed before sending a player to another host, either by the backend server or by a plugin using the Player.transferToHost(InetSocketAddress) method.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/connection/PreTransferEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/connection/PreTransferEvent.html",
       "name": "PreTransferEvent",
       "source": "velocity"
     },
@@ -12882,7 +12882,7 @@
       },
       "href": "com/velocitypowered/api/event/proxy/ProxyInitializeEvent.html",
       "javadoc": "This event is fired by the proxy after plugins have been loaded but before the proxy starts accepting connections. Velocity will wait for this event to finish firing before it begins to accept new connections.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/proxy/ProxyInitializeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/proxy/ProxyInitializeEvent.html",
       "name": "ProxyInitializeEvent",
       "source": "velocity"
     },
@@ -12910,7 +12910,7 @@
       },
       "href": "net/md_5/bungee/api/event/ProxyPingEvent.html",
       "javadoc": "Called when the proxy is queried for status from the server list.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/ProxyPingEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/ProxyPingEvent.html",
       "name": "ProxyPingEvent",
       "source": "bungee"
     },
@@ -12935,7 +12935,7 @@
       },
       "href": "com/velocitypowered/api/event/proxy/ProxyPingEvent.html",
       "javadoc": "This event is fired when a request for server information is sent by a remote client, or when the server sends the MOTD and favicon to the client after a successful login. Velocity will wait on this event to finish firing before delivering the results to the remote client, but you are urged to handle this event as quickly as possible when handling this event due to the amount of ping packets a client can send.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/proxy/ProxyPingEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/proxy/ProxyPingEvent.html",
       "name": "ProxyPingEvent",
       "source": "velocity"
     },
@@ -12971,7 +12971,7 @@
       },
       "href": "com/velocitypowered/api/event/proxy/ProxyPreShutdownEvent.html",
       "javadoc": "This event is fired by the proxy after it has stopped accepting new connections, but before players are disconnected. This is the last point at which you can interact with currently connected players, for example to transfer them to another proxy or perform other cleanup tasks.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/proxy/ProxyPreShutdownEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/proxy/ProxyPreShutdownEvent.html",
       "name": "ProxyPreShutdownEvent",
       "source": "velocity"
     },
@@ -12999,7 +12999,7 @@
       },
       "href": "com/velocitypowered/api/event/query/ProxyQueryEvent.html",
       "javadoc": "This event is fired if proxy is getting queried over GS4 Query protocol. Velocity will wait on this event to fire before providing a response to the client.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/query/ProxyQueryEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/query/ProxyQueryEvent.html",
       "name": "ProxyQueryEvent",
       "source": "velocity"
     },
@@ -13026,7 +13026,7 @@
       },
       "href": "net/md_5/bungee/api/event/ProxyReloadEvent.html",
       "javadoc": "Called when somebody reloads BungeeCord",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/ProxyReloadEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/ProxyReloadEvent.html",
       "name": "ProxyReloadEvent",
       "source": "bungee"
     },
@@ -13053,7 +13053,7 @@
       },
       "href": "com/velocitypowered/api/event/proxy/ProxyReloadEvent.html",
       "javadoc": "This event is fired when the proxy is reloaded by the user using /velocity reload.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/proxy/ProxyReloadEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/proxy/ProxyReloadEvent.html",
       "name": "ProxyReloadEvent",
       "source": "velocity"
     },
@@ -13082,7 +13082,7 @@
       },
       "href": "com/velocitypowered/api/event/proxy/ProxyShutdownEvent.html",
       "javadoc": "This event is fired by the proxy after the proxy has stopped accepting connections but before the proxy process exits. Velocity will wait for this event to finish firing before it exits.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/proxy/ProxyShutdownEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/proxy/ProxyShutdownEvent.html",
       "name": "ProxyShutdownEvent",
       "source": "velocity"
     },
@@ -13421,7 +13421,7 @@
       },
       "href": "com/velocitypowered/api/event/ResultedEvent.html",
       "javadoc": "Indicates an event that has a result attached to it.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/ResultedEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/ResultedEvent.html",
       "name": "ResultedEvent",
       "source": "velocity"
     },
@@ -13450,7 +13450,7 @@
       },
       "href": "org/purpurmc/purpur/event/entity/RidableMoveEvent.html",
       "javadoc": "Triggered when a ridable mob moves with a rider",
-      "link": "https://purpurmc.org/javadoc/org/purpurmc/purpur/event/entity/RidableMoveEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/purpur/26.3/org/purpurmc/purpur/event/entity/RidableMoveEvent.html",
       "name": "RidableMoveEvent",
       "source": "purpur"
     },
@@ -13478,7 +13478,7 @@
         ]
       },
       "href": "org/purpurmc/purpur/event/entity/RidableSpacebarEvent.html",
-      "link": "https://purpurmc.org/javadoc/org/purpurmc/purpur/event/entity/RidableSpacebarEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/purpur/26.3/org/purpurmc/purpur/event/entity/RidableSpacebarEvent.html",
       "name": "RidableSpacebarEvent",
       "source": "purpur"
     },
@@ -13565,7 +13565,7 @@
       },
       "href": "net/md_5/bungee/api/event/ServerConnectedEvent.html",
       "javadoc": "Not to be confused with ServerConnectEvent, this event is called once a connection to a server is fully operational, and is about to hand over control of the session to the player. It is useful if you wish to send information to the server before the player logs in.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/ServerConnectedEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/ServerConnectedEvent.html",
       "name": "ServerConnectedEvent",
       "source": "bungee"
     },
@@ -13595,7 +13595,7 @@
       },
       "href": "com/velocitypowered/api/event/player/ServerConnectedEvent.html",
       "javadoc": "This event is fired once the player has successfully connected to the target server and the connection to the previous server has been de-established. Note: For historical reasons, Velocity does wait on this event to finish firing before continuing the server connection process. This behavior is deprecated and likely to be removed in Polymer.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/ServerConnectedEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/ServerConnectedEvent.html",
       "name": "ServerConnectedEvent",
       "source": "velocity"
     },
@@ -13627,7 +13627,7 @@
       },
       "href": "net/md_5/bungee/api/event/ServerConnectEvent.html",
       "javadoc": "Called when deciding to connect to a server. At the time when this event is called, no connection has actually been made. Cancelling the event will ensure that the connection does not proceed and can be useful to prevent certain players from accessing certain servers.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/ServerConnectEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/ServerConnectEvent.html",
       "name": "ServerConnectEvent",
       "source": "bungee"
     },
@@ -13659,7 +13659,7 @@
       },
       "href": "net/md_5/bungee/api/event/ServerDisconnectEvent.html",
       "javadoc": "Called when the player is disconnected from a server, for example during server switching. If the player is kicked from a server, ServerKickEvent will be called instead.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/ServerDisconnectEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/ServerDisconnectEvent.html",
       "name": "ServerDisconnectEvent",
       "source": "bungee"
     },
@@ -13746,7 +13746,7 @@
       },
       "href": "net/md_5/bungee/api/event/ServerKickEvent.html",
       "javadoc": "Represents a player getting kicked from a server.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/ServerKickEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/ServerKickEvent.html",
       "name": "ServerKickEvent",
       "source": "bungee"
     },
@@ -13836,7 +13836,7 @@
       },
       "href": "com/velocitypowered/api/event/player/ServerLoginPluginMessageEvent.html",
       "javadoc": "Fired when a server sends a login plugin message to the proxy. Plugins have the opportunity to respond to the messages as needed. Velocity will wait on this event to finish. The server will be responsible for continuing the login process once the server is satisfied with any login plugin responses sent by proxy plugins (or messages indicating a lack of response).",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/ServerLoginPluginMessageEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/ServerLoginPluginMessageEvent.html",
       "name": "ServerLoginPluginMessageEvent",
       "source": "velocity"
     },
@@ -13867,7 +13867,7 @@
       },
       "href": "com/velocitypowered/api/event/player/ServerPostConnectEvent.html",
       "javadoc": "Fired after the player has connected to a server. The server the player is now connected to is available in Player.getCurrentServer(). Velocity will not wait on this event to finish firing.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/ServerPostConnectEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/ServerPostConnectEvent.html",
       "name": "ServerPostConnectEvent",
       "source": "velocity"
     },
@@ -13899,7 +13899,7 @@
       },
       "href": "com/velocitypowered/api/event/player/ServerPreConnectEvent.html",
       "javadoc": "This event is fired before the player connects to a server. Velocity will wait on this event to finish firing before initiating the connection.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/ServerPreConnectEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/ServerPreConnectEvent.html",
       "name": "ServerPreConnectEvent",
       "source": "velocity"
     },
@@ -13927,7 +13927,7 @@
       },
       "href": "com/velocitypowered/api/event/proxy/server/ServerRegisteredEvent.html",
       "javadoc": "This event is fired by the proxy after a backend server is registered to the server map. Currently, it may occur when a server is registered dynamically at runtime or when a server is replaced due to configuration reload.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/proxy/server/ServerRegisteredEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/proxy/server/ServerRegisteredEvent.html",
       "name": "ServerRegisteredEvent",
       "source": "velocity"
     },
@@ -13958,7 +13958,7 @@
       },
       "href": "com/velocitypowered/api/event/player/ServerResourcePackRemoveEvent.html",
       "javadoc": "This event is fired when the downstream server tries to remove a resource pack from player or clear all of them. The proxy will wait on this event to finish before forwarding the action to the user. If this event is denied, no resource packs will be removed from player.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/ServerResourcePackRemoveEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/ServerResourcePackRemoveEvent.html",
       "name": "ServerResourcePackRemoveEvent",
       "source": "velocity"
     },
@@ -13988,7 +13988,7 @@
       },
       "href": "com/velocitypowered/api/event/player/ServerResourcePackSendEvent.html",
       "javadoc": "This event is fired when the downstream server tries to send a player a ResourcePack packet. The proxy will wait on this event to finish before forwarding the resource pack to the user. If this event is denied, it will retroactively send a DENIED status to the downstream server in response. If the downstream server has it set to \"forced\" it will forcefully disconnect the user.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/ServerResourcePackSendEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/ServerResourcePackSendEvent.html",
       "name": "ServerResourcePackSendEvent",
       "source": "velocity"
     },
@@ -14024,7 +14024,7 @@
       },
       "href": "net/md_5/bungee/api/event/ServerSendServerLinksEvent.html",
       "javadoc": "Called when the server the player is connected to sends server links.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/ServerSendServerLinksEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/ServerSendServerLinksEvent.html",
       "name": "ServerSendServerLinksEvent",
       "source": "bungee",
       "keywords": {
@@ -14068,7 +14068,7 @@
       },
       "href": "net/md_5/bungee/api/event/ServerSwitchEvent.html",
       "javadoc": "Called when a player has changed servers.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/ServerSwitchEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/ServerSwitchEvent.html",
       "name": "ServerSwitchEvent",
       "source": "bungee"
     },
@@ -14153,7 +14153,7 @@
       },
       "href": "com/velocitypowered/api/event/proxy/server/ServerUnregisteredEvent.html",
       "javadoc": "This event is fired by the proxy after a backend server is unregistered from the server map. Currently, it may occur when a server is unregistered dynamically at runtime or when a server is replaced due to configuration reload.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/proxy/server/ServerUnregisteredEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/proxy/server/ServerUnregisteredEvent.html",
       "name": "ServerUnregisteredEvent",
       "source": "velocity"
     },
@@ -14271,7 +14271,7 @@
       },
       "href": "net/md_5/bungee/api/event/SettingsChangedEvent.html",
       "javadoc": "Called after a ProxiedPlayer changed one or more of the following (client-side) settings: View distance Locale Displayed skin parts Chat visibility Chat colors Main hand side (left or right)",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/SettingsChangedEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/SettingsChangedEvent.html",
       "name": "SettingsChangedEvent",
       "source": "bungee"
     },
@@ -14843,7 +14843,7 @@
       },
       "href": "net/md_5/bungee/api/event/TabCompleteEvent.html",
       "javadoc": "Event called when a player uses tab completion.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/TabCompleteEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/TabCompleteEvent.html",
       "name": "TabCompleteEvent",
       "source": "bungee"
     },
@@ -14905,7 +14905,7 @@
       },
       "href": "com/velocitypowered/api/event/player/TabCompleteEvent.html",
       "javadoc": "This event is fired after a tab complete response is sent by the remote server, for clients on 1.12.2 and below. You have the opportunity to modify the response sent to the remote player. Velocity will wait for this event to finish firing before sending the tab complete results to the client. Be sure to be as fast as possible, since the client will freeze while it waits for the tab complete results.",
-      "link": "https://jd.papermc.io/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/TabCompleteEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/velocity/3.6.0-SNAPSHOT/com/velocitypowered/api/event/player/TabCompleteEvent.html",
       "name": "TabCompleteEvent",
       "source": "velocity"
     },
@@ -14935,7 +14935,7 @@
       },
       "href": "net/md_5/bungee/api/event/TabCompleteResponseEvent.html",
       "javadoc": "Event called when a backend server sends a response to a player asking to tab-complete a chat message or command. Note that this is not called when BungeeCord or a plugin responds to a tab-complete request. Use TabCompleteEvent for that.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/TabCompleteResponseEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/TabCompleteResponseEvent.html",
       "name": "TabCompleteResponseEvent",
       "source": "bungee"
     },
@@ -14997,7 +14997,7 @@
       "abstract": true,
       "href": "net/md_5/bungee/api/event/TargetedEvent.html",
       "javadoc": "An event which occurs in the communication between two nodes.",
-      "link": "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/TargetedEvent.java",
+      "link": "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/TargetedEvent.html",
       "name": "TargetedEvent",
       "source": "bungee"
     },

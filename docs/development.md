@@ -30,9 +30,11 @@ Server event history lives in `data/minecraft/{version}/events.json`.
 `data/events.json` is the latest merged dataset, and `data/proxy/events.json` contains the latest proxy events; proxy history is not maintained.
 The [downloader workflow](../AGENTS.md#downloader-usage) covers latest, selected-version, and all-version refreshes.
 Latest refreshes also retain a fixed server snapshot when all server sources agree on the Minecraft version, so that version remains searchable after the sources advance.
-The downloader uses official reference URLs when the public Javadoc title identifies the same source and exact Minecraft version. Paper has versioned official URLs; Spigot and Purpur publish moving latest URLs. Historical or unavailable official pages fall back to the separate [Javadoc mirror](https://github.com/sya-ri/spigot-javadoc).
+The downloader checks the official Javadoc title against the source, Minecraft version and build number when present. Paper can advance builds within a version. Spigot and Purpur publish moving latest URLs. Purpur uses the version of the selected stable Maven artifact even when its download API has advanced to an experimental release. Historical or unavailable official pages fall back to the separate [Javadoc mirror](https://github.com/sya-ri/spigot-javadoc).
 Historical downloads write mirror files to the ignored `spigot-javadoc/docs/{source}/{version}/` directory. To publish them, copy the generated version directories into a checkout of the mirror and follow its publishing instructions.
-Official-link checks happen during generation, not on each search request. When Spigot or Purpur advances, regenerate the preceding fixed version and publish its mirror before dropping that version's official reference links. Stored links do not automatically revalidate themselves, and official pages can update builds within the same Minecraft version.
+For a fixed snapshot, use the build recorded in its `versions.json` when publishing a mirror. A fresh historical download can select a newer build. Preserve the JDK-generated event pages for legacy Purpur when processing API patches.
+
+Velocity documentation lives at `velocity/{api-version}/`. BungeeCord uses `bungee/{api-version}-{build}/` generated from the matching GitHub release. See the [mirror build notes](https://github.com/sya-ri/spigot-javadoc#pinned-documentation). Publish new mirror directories before updating the latest dataset. The latest downloader checks the version and class index of changed mirror links. Stored links are not revalidated at search time.
 Refreshes change tracked data, so select the intended versions and review the resulting diff.
 
 ## i18n

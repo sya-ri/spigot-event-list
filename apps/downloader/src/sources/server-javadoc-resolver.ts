@@ -236,16 +236,16 @@ export const resolvePurpurJavadoc = async (
 };
 
 export const resolvePurpurLatestJavadoc = async (
-  minecraftVersion: string,
   releaseVersion: string,
   buildNumber: number,
 ): Promise<ResolvedServerJavadoc> => {
+  const minecraftVersion = releaseVersion.replace(/\.build\.\d+-stable$/, "");
   const location = createPurpurReleaseLocation(releaseVersion);
   const resolvedUrl = await resolveLocationUrl(location);
   return {
     sourceName: "Purpur",
     minecraftVersion,
-    versionLabel: releaseVersion.replace(/\.build\.\d+-stable$/, ""),
+    versionLabel: minecraftVersion,
     location,
     javadocUrl: "https://purpurmc.org/javadoc/",
     downloadPageUrl: `https://purpurmc.org/download/purpur/${minecraftVersion}`,

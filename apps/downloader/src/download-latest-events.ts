@@ -12,6 +12,7 @@ import { fetchText } from "./http.ts";
 import { reuseEventMetadata } from "./event-metadata.ts";
 import { extractJavadocText } from "./javadoc-text.ts";
 import { reuseUnchangedPaperEvents } from "./sources/paper-event-sources.ts";
+import { sourceNames, verifyNewMirrorLinks } from "./server-javadoc-links.ts";
 
 const { proxyDataPath, readLatestServerEvents, readLatestServerVersions } = createDataPaths(
   path.resolve(process.cwd(), "../../data"),
@@ -85,6 +86,9 @@ const downloadLatestEvents = async (
       }
       events[key] = event;
     }
+  }
+  if (!options.mirrorDirectoryBySourceName) {
+    await verifyNewMirrorLinks(sources, events, lastEvents);
   }
   for (const [key, event] of Object.entries(events)) {
     events[key] = reuseEventMetadata(event, lastEvents[key]);
@@ -205,7 +209,7 @@ const applyToSources = (
 ) => {
   return Promise.all(
     Object.values(sources).map(async (eventType) => {
-      const sourceName = eventType.sourceName ?? getNameFromSourceType(eventType.source);
+      const sourceName = eventType.sourceName ?? sourceNames[eventType.source];
       const body = await readers[sourceName].readPage(eventType.href);
       try {
         const $ = load(body);
@@ -381,21 +385,6 @@ const getJavadocSelectors = ($: ReturnType<typeof load>) => {
     return ["#class-description", ".type-signature"] as const;
   }
   return [".description", "pre"] as const;
-};
-
-const getNameFromSourceType = (type: SourceType) => {
-  switch (type) {
-    case "spigot":
-      return "Spigot";
-    case "paper":
-      return "Paper";
-    case "purpur":
-      return "Purpur";
-    case "bungee":
-      return "Bungee";
-    case "velocity":
-      return "Velocity";
-  }
 };
 
 export default downloadLatestEvents;

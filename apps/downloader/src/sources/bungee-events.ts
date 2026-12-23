@@ -8,7 +8,7 @@ import { fetchStream } from "../http.ts";
 
 const javaRoot = "api/src/main/java";
 
-function parseBungeeEvent(tag: string, file: string, source: string): EventType {
+function parseBungeeEvent(linkBase: string, file: string, source: string): EventType {
   const name = path.basename(file, ".java");
   const declaration = /^\s*public\s+((?:(?:abstract|final)\s+)*)class\s+(\w+)\b/m.exec(source);
   if (!declaration || declaration[2] !== name) throw new Error(`Invalid BungeeCord event: ${file}`);
@@ -26,11 +26,12 @@ function parseBungeeEvent(tag: string, file: string, source: string): EventType 
   const $ = load(summary);
   $("p, br, li").before(" ").after(" ");
   const status = /@(?:[\w.]+\.)?(Experimental|Beta|Deprecated)\b/.exec(annotations);
+  const href = file.replace(/\.java$/, ".html");
   return {
     name,
     source: "bungee",
-    href: file.replace(/\.java$/, ".html"),
-    link: `https://github.com/SpigotMC/BungeeCord/blob/${tag}/${javaRoot}/${file}`,
+    href,
+    link: linkBase + href,
     description: { en: "", ja: "" },
     javadoc: $.text().replace(/\s+/g, " ").trim(),
     abstract: declaration[1].includes("abstract") || undefined,
@@ -39,7 +40,7 @@ function parseBungeeEvent(tag: string, file: string, source: string): EventType 
 }
 
 // GitHub releases include the sources, but the Maven Javadoc snapshot can lag behind.
-export async function loadBungeeEvents(tag: string, directory: string) {
+export async function loadBungeeEvents(tag: string, directory: string, linkBase: string) {
   const { stream } = await fetchStream(
     `https://codeload.github.com/SpigotMC/BungeeCord/tar.gz/refs/tags/${tag}`,
   );
@@ -49,7 +50,11 @@ export async function loadBungeeEvents(tag: string, directory: string) {
     cwd: directory,
   })) {
     const file = entry.split(path.sep).join("/").split(`/${javaRoot}/`)[1];
-    const event = parseBungeeEvent(tag, file, await readFile(path.join(directory, entry), "utf8"));
+    const event = parseBungeeEvent(
+      linkBase,
+      file,
+      await readFile(path.join(directory, entry), "utf8"),
+    );
     events[event.name + event.source] = event;
   }
   if (!events.Eventbungee || Object.keys(events).length < 2) {

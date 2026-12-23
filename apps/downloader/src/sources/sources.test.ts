@@ -6,7 +6,6 @@ import { buffer } from "node:stream/consumers";
 import { test } from "node:test";
 import { tgz, zip } from "compressing";
 import type EventType from "@spigot-event-list/catalog/types/event-type";
-import { loadBungeeEvents } from "./bungee-events.ts";
 import { reuseUnchangedPaperEvents } from "./paper-event-sources.ts";
 import { getSources } from "./sources.ts";
 
@@ -33,6 +32,11 @@ test("resolves only requested proxy metadata without depending on server endpoin
     "https://github.com/SpigotMC/BungeeCord/releases/tag/build/b2119",
   );
   assert.equal(result.Velocity.buildNumber, 2);
+  assert.ok("javadocUrl" in result.Velocity);
+  assert.equal(
+    result.Velocity.javadocUrl,
+    "https://spigot-javadoc.s7a.dev/velocity/3.4.0-SNAPSHOT/",
+  );
   assert.equal(urls.length, 4);
 });
 
@@ -64,19 +68,24 @@ test("BungeeCord releases preserve event identity, class annotations and Javadoc
     { relativePath: `${root}/event/ExampleEvent.java` },
   );
   context.mock.method(globalThis, "fetch", async (input: string) => {
+    if (input.endsWith("/releases/latest")) return Response.json({ tag_name: "build/b2119" });
+    if (input.endsWith("/pom.xml"))
+      return new Response("<project><version>26.1-R0.1-SNAPSHOT</version></project>");
     assert.equal(
       input,
       "https://codeload.github.com/SpigotMC/BungeeCord/tar.gz/refs/tags/build/b2119",
     );
     return new Response(new Uint8Array(await buffer(archive)));
   });
-  const events = await loadBungeeEvents("build/b2119", directory);
+  const { Bungee } = await getSources(["Bungee"]);
+  assert.ok("loadEvents" in Bungee);
+  const events = await Bungee.loadEvents(directory);
   assert.deepEqual(Object.keys(events).sort(), ["Eventbungee", "ExampleEventbungee"]);
   const event = events.ExampleEventbungee;
   assert.equal(event.href, "net/md_5/bungee/api/event/ExampleEvent.html");
   assert.equal(
     event.link,
-    "https://github.com/SpigotMC/BungeeCord/blob/build/b2119/api/src/main/java/net/md_5/bungee/api/event/ExampleEvent.java",
+    "https://spigot-javadoc.s7a.dev/bungee/26.1-2119/net/md_5/bungee/api/event/ExampleEvent.html",
   );
   assert.equal(event.javadoc, "Sent to a ProxiedPlayer. Includes links.");
   assert.equal(event.abstract, true);

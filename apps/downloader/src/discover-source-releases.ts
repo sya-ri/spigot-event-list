@@ -106,16 +106,8 @@ const discoverPaperReleases = async (options: DiscoverOptions): Promise<ReleaseD
 
 const discoverPurpurReleases = async (options: DiscoverOptions): Promise<ReleaseDiscovery[]> => {
   if (!options.allVersions && options.versions.length === 0) {
-    return [
-      await Promise.all([purpurVersion(), purpurReleaseVersion()]).then(
-        async ([version, releaseVersion]) =>
-          resolvePurpurLatestJavadoc(
-            version,
-            releaseVersion,
-            purpurReleaseBuildNumber(releaseVersion),
-          ),
-      ),
-    ];
+    const release = await purpurReleaseVersion();
+    return [await resolvePurpurLatestJavadoc(release, purpurReleaseBuildNumber(release))];
   }
   return compactReleases(
     await Promise.all(

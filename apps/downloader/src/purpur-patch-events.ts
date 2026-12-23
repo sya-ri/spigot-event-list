@@ -232,14 +232,21 @@ export const loadLegacyPurpurEvents = async ({
         .replace(/\\/g, "/")}`;
       const destination = path.join(mirrorDirectory, entry.htmlPath);
       await mkdir(path.dirname(destination), { recursive: true });
-      await writeFile(
-        destination,
-        createLegacyPurpurHtml({
-          event: entry.event,
-          packageName: entry.packageName,
-          sourceUrl,
-        }),
-      );
+      // A checked-out mirror may already have JDK-generated class documentation.
+      // Never replace it with a summary extracted from a patch.
+      try {
+        await writeFile(
+          destination,
+          createLegacyPurpurHtml({
+            event: entry.event,
+            packageName: entry.packageName,
+            sourceUrl,
+          }),
+          { flag: "wx" },
+        );
+      } catch (error) {
+        if ((error as NodeJS.ErrnoException).code !== "EEXIST") throw error;
+      }
     }
 
     return Object.fromEntries(

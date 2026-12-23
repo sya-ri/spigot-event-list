@@ -31,14 +31,7 @@ for (const version of ["26.2", "26.3"]) {
       assert.equal(result.total, 1);
       assert.equal(result.events[0].name, name);
       assert.equal(result.events[0].version, version);
-      const referenceBase =
-        source === "paper"
-          ? `https://jd.papermc.io/paper/${version}/`
-          : version === "26.2"
-            ? `https://spigot-javadoc.s7a.dev/${source}/${version}/`
-            : source === "spigot"
-              ? "https://hub.spigotmc.org/javadocs/spigot/"
-              : "https://purpurmc.org/javadoc/";
+      const referenceBase = `https://spigot-javadoc.s7a.dev/${source}/${version}/`;
       assert.equal(result.events[0].link, referenceBase + href);
     }
   });

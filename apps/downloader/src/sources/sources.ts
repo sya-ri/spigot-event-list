@@ -1,10 +1,11 @@
 import SourceType from "@spigot-event-list/catalog/types/source-type";
 import type EventType from "@spigot-event-list/catalog/types/event-type";
 import { toSourceFromRelease } from "../discover-source-releases.ts";
+import { mirrorBase } from "../server-javadoc-links.ts";
 import { loadBungeeEvents } from "./bungee-events.ts";
 import {
   createPaperLocation,
-  createPurpurReleaseLocation,
+  resolvePurpurLatestJavadoc,
   resolveSpigotJavadoc,
   type JavadocLocation,
 } from "./server-javadoc-resolver.ts";
@@ -14,14 +15,10 @@ import {
   paperVersion,
   purpurReleaseBuildNumber,
   purpurReleaseVersion,
-  purpurVersion,
   spigotVersion,
   velocityBuildNumber,
   velocityVersion,
 } from "./source-version.ts";
-
-const normalizePurpurVersionLabel = (version: string) =>
-  version.replace(/\.build\.\d+-stable$/, "");
 
 type SourceVersion = {
   versionLabel: string;
@@ -49,7 +46,8 @@ const sourceLoaders = {
       versionLabel,
       buildNumber,
       downloadUrl: `https://github.com/SpigotMC/BungeeCord/releases/tag/${tag}`,
-      loadEvents: (directory) => loadBungeeEvents(tag, directory),
+      loadEvents: (directory) =>
+        loadBungeeEvents(tag, directory, mirrorBase("bungee", `${versionLabel}-${buildNumber}`)),
     };
   },
   Paper: () =>
@@ -62,18 +60,12 @@ const sourceLoaders = {
       javadocUrl: `https://jd.papermc.io/paper/${version}/`,
       buildNumber: await paperBuildNumber(version),
     })),
-  Purpur: () =>
-    Promise.all([purpurVersion(), purpurReleaseVersion()]).then(
-      async ([minecraftVersion, releaseVersion]) => ({
-        location: createPurpurReleaseLocation(releaseVersion),
-        versionLabel: normalizePurpurVersionLabel(releaseVersion),
-        allClasses: "allclasses-index.html",
-        downloadSources: ["purpur"],
-        downloadUrl: `https://purpurmc.org/download/purpur/${minecraftVersion}`,
-        javadocUrl: "https://purpurmc.org/javadoc/",
-        buildNumber: purpurReleaseBuildNumber(releaseVersion),
-      }),
-    ),
+  Purpur: async () => {
+    const release = await purpurReleaseVersion();
+    return toSourceFromRelease(
+      await resolvePurpurLatestJavadoc(release, purpurReleaseBuildNumber(release)),
+    );
+  },
   Spigot: () => spigotVersion().then(resolveSpigotJavadoc).then(toSourceFromRelease),
   Velocity: () =>
     velocityVersion().then(async (version) => ({
@@ -92,7 +84,7 @@ const sourceLoaders = {
       allClasses: "allclasses-index.html",
       downloadSources: ["velocity"],
       downloadUrl: "https://papermc.io/downloads/velocity",
-      javadocUrl: `https://jd.papermc.io/velocity/${version}/`,
+      javadocUrl: mirrorBase("velocity", version),
       buildNumber: await velocityBuildNumber(version),
     })),
 } satisfies Record<string, () => Promise<Source>>;

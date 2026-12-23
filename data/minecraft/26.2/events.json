@@ -32,7 +32,7 @@
       "abstract": true,
       "href": "io/papermc/paper/event/player/AbstractChatEvent.html",
       "javadoc": "An abstract implementation of a chat event, handling shared logic.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/AbstractChatEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/AbstractChatEvent.html",
       "name": "AbstractChatEvent",
       "source": "paper"
     },
@@ -62,7 +62,7 @@
       },
       "abstract": true,
       "href": "io/papermc/paper/event/player/AbstractRespawnEvent.html",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/AbstractRespawnEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/AbstractRespawnEvent.html",
       "name": "AbstractRespawnEvent",
       "source": "paper"
     },
@@ -91,7 +91,7 @@
       },
       "href": "com/destroystokyo/paper/event/block/AnvilDamagedEvent.html",
       "javadoc": "Called when an anvil is damaged from being used",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/block/AnvilDamagedEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/block/AnvilDamagedEvent.html",
       "name": "AnvilDamagedEvent",
       "source": "paper"
     },
@@ -236,7 +236,7 @@
         ]
       },
       "href": "io/papermc/paper/event/player/AsyncChatCommandDecorateEvent.html",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/AsyncChatCommandDecorateEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/AsyncChatCommandDecorateEvent.html",
       "name": "AsyncChatCommandDecorateEvent",
       "source": "paper"
     },
@@ -270,7 +270,7 @@
       },
       "href": "io/papermc/paper/event/player/AsyncChatDecorateEvent.html",
       "javadoc": "This event is fired when the server decorates a component for chat purposes. This is called before AsyncChatEvent and the other chat events. It is recommended that you modify the message here, and use the chat events for modifying receivers and later the chat type. If you want to keep the message as \"signed\" for the clients who get it, be sure to include the entire original message somewhere in the final message. See AsyncChatCommandDecorateEvent for the decoration of messages sent via commands",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/AsyncChatDecorateEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/AsyncChatDecorateEvent.html",
       "name": "AsyncChatDecorateEvent",
       "source": "paper"
     },
@@ -298,7 +298,7 @@
       },
       "href": "io/papermc/paper/event/player/AsyncChatEvent.html",
       "javadoc": "An event fired when a Player sends a chat message to the server. This event will sometimes fire synchronously, depending on how it was triggered. If a player is the direct cause of this event by an incoming packet, this event will be asynchronous. If a plugin triggers this event by compelling a player to chat, this event will be synchronous. Care should be taken to check Event.isAsynchronous() and treat the event appropriately.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/AsyncChatEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/AsyncChatEvent.html",
       "name": "AsyncChatEvent",
       "source": "paper"
     },
@@ -388,7 +388,7 @@
       },
       "href": "io/papermc/paper/event/connection/configuration/AsyncPlayerConnectionConfigureEvent.html",
       "javadoc": "An event that allows you to configure the player. This is async and allows you to run configuration code on the player. Once this event has finished execution, the player connection will continue. This occurs after configuration, but before the player has entered the world.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/connection/configuration/AsyncPlayerConnectionConfigureEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/connection/configuration/AsyncPlayerConnectionConfigureEvent.html",
       "name": "AsyncPlayerConnectionConfigureEvent",
       "source": "paper"
     },
@@ -453,7 +453,7 @@
       },
       "href": "com/destroystokyo/paper/event/brigadier/AsyncPlayerSendCommandsEvent.html",
       "javadoc": "Fired any time a Brigadier RootCommandNode is generated for a player to inform the client of commands. You may manipulate this CommandNode to change what the client sees. This event may fire on login, world change, and permission rebuilds, by plugin request, and potentially future means. This event will fire before PlayerCommandSendEvent, so no filtering has been done by other plugins yet. WARNING: This event will potentially (and most likely) fire twice! Once for Async, and once again for Sync. It is important that you check event.isAsynchronous() and event.hasFiredAsync() to ensure you only act once. If for some reason we are unable to send this asynchronously in the future, only the sync method will fire. Your logic should look like this: if (event.isAsynchronous() || !event.hasFiredAsync()) { // do stuff } If your logic is not safe to run asynchronously, only react to the synchronous version. This is a draft/experimental API and is subject to change.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/brigadier/AsyncPlayerSendCommandsEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/brigadier/AsyncPlayerSendCommandsEvent.html",
       "name": "AsyncPlayerSendCommandsEvent",
       "source": "paper"
     },
@@ -483,7 +483,7 @@
       },
       "href": "com/destroystokyo/paper/event/brigadier/AsyncPlayerSendSuggestionsEvent.html",
       "javadoc": "Called when sending Suggestions to the client. Will be called asynchronously if a plugin marks the AsyncTabCompleteEvent event handled asynchronously, otherwise called synchronously.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/brigadier/AsyncPlayerSendSuggestionsEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/brigadier/AsyncPlayerSendSuggestionsEvent.html",
       "name": "AsyncPlayerSendSuggestionsEvent",
       "source": "paper"
     },
@@ -511,7 +511,7 @@
       },
       "href": "io/papermc/paper/event/player/AsyncPlayerSpawnLocationEvent.html",
       "javadoc": "Called when selecting a player's spawn location (i.e. joining the server or reconfiguring). The player will be kept in the configuration phase until all event handlers return and the spawn location is loaded.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/AsyncPlayerSpawnLocationEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/AsyncPlayerSpawnLocationEvent.html",
       "name": "AsyncPlayerSpawnLocationEvent",
       "source": "paper"
     },
@@ -537,7 +537,7 @@
       },
       "href": "io/papermc/paper/event/server/AsyncServerDataFixerRemoveBlockEntityEvent.html",
       "javadoc": "This event is emitted by the server when the data fixer is removing a block entity associated with a block due to the block entity type no longer existing in this minecraft version. Notable examples include the removal of the bed block entity in 26.2. WARNING: While this event is prefixed with 'Async' it is executed as part of the chunk loading process. It may hence either execute on the chunk loading worker threads or the servers main thread, if a chunk load is executed there. In either case, heavy or blocking work is strongly discouraged to ensure the server runs smoothly. This is also applicable for the chunk loading worker threads, which the server main thread might be blocking on. Schedule large amount of work into separate thread pools.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/server/AsyncServerDataFixerRemoveBlockEntityEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/server/AsyncServerDataFixerRemoveBlockEntityEvent.html",
       "name": "AsyncServerDataFixerRemoveBlockEntityEvent",
       "source": "paper"
     },
@@ -629,7 +629,7 @@
       },
       "href": "com/destroystokyo/paper/event/server/AsyncTabCompleteEvent.html",
       "javadoc": "Allows plugins to compute tab completion results asynchronously. If this event provides completions, then the standard synchronous process will not be fired to populate the results. However, the synchronous TabCompleteEvent will fire with the Async results. Only 1 process will be allowed to provide completions, the Async Event, or the standard process.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/server/AsyncTabCompleteEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/server/AsyncTabCompleteEvent.html",
       "name": "AsyncTabCompleteEvent",
       "source": "paper"
     },
@@ -688,7 +688,7 @@
       },
       "href": "io/papermc/paper/event/block/BeaconActivatedEvent.html",
       "javadoc": "Called when a beacon is activated. Activation occurs when the beacon beam becomes visible.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/block/BeaconActivatedEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/block/BeaconActivatedEvent.html",
       "name": "BeaconActivatedEvent",
       "source": "paper"
     },
@@ -719,7 +719,7 @@
       },
       "href": "io/papermc/paper/event/block/BeaconDeactivatedEvent.html",
       "javadoc": "Called when a beacon is deactivated, either because its base block(s) or itself were destroyed.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/block/BeaconDeactivatedEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/block/BeaconDeactivatedEvent.html",
       "name": "BeaconDeactivatedEvent",
       "source": "paper"
     },
@@ -749,7 +749,7 @@
       },
       "href": "com/destroystokyo/paper/event/block/BeaconEffectEvent.html",
       "javadoc": "Called when a beacon effect is being applied to a player.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/block/BeaconEffectEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/block/BeaconEffectEvent.html",
       "name": "BeaconEffectEvent",
       "source": "paper"
     },
@@ -896,7 +896,7 @@
       },
       "href": "io/papermc/paper/event/block/BellRevealRaiderEvent.html",
       "javadoc": "Called when a Raider is revealed by a bell.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/block/BellRevealRaiderEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/block/BellRevealRaiderEvent.html",
       "name": "BellRevealRaiderEvent",
       "source": "paper"
     },
@@ -930,7 +930,7 @@
       },
       "href": "io/papermc/paper/event/block/BellRingEvent.html",
       "javadoc": "Called when a bell is rung.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/block/BellRingEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/block/BellRingEvent.html",
       "name": "BellRingEvent",
       "source": "paper"
     },
@@ -991,7 +991,7 @@
       },
       "href": "io/papermc/paper/event/block/BlockBreakBlockEvent.html",
       "javadoc": "Called when a block forces another block to break and drop items. Currently called for piston's and liquid flows.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/block/BlockBreakBlockEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/block/BlockBreakBlockEvent.html",
       "name": "BlockBreakBlockEvent",
       "source": "paper"
     },
@@ -1054,7 +1054,7 @@
       },
       "href": "io/papermc/paper/event/block/BlockBreakProgressUpdateEvent.html",
       "javadoc": "Called when the progress of a block break is updated.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/block/BlockBreakProgressUpdateEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/block/BlockBreakProgressUpdateEvent.html",
       "name": "BlockBreakProgressUpdateEvent",
       "source": "paper"
     },
@@ -1276,7 +1276,7 @@
       },
       "href": "com/destroystokyo/paper/event/block/BlockDestroyEvent.html",
       "javadoc": "Fired anytime the server intends to 'destroy' a block through some triggering reason. This does not fire anytime a block is set to air, but only with more direct triggers such as physics updates, pistons, entities changing blocks, commands set to \"Destroy\". This event is associated with the game playing a sound effect at the block in question, when something can be described as \"intend to destroy what is there\", Events such as leaves decaying, pistons retracting (where the block is moving), does NOT fire this event.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/block/BlockDestroyEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/block/BlockDestroyEvent.html",
       "name": "BlockDestroyEvent",
       "source": "paper"
     },
@@ -1544,7 +1544,7 @@
       },
       "href": "io/papermc/paper/event/block/BlockFailedDispenseEvent.html",
       "javadoc": "Called when a block tries to dispense an item, but its inventory is empty.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/block/BlockFailedDispenseEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/block/BlockFailedDispenseEvent.html",
       "name": "BlockFailedDispenseEvent",
       "source": "paper"
     },
@@ -1719,7 +1719,7 @@
       },
       "href": "io/papermc/paper/event/block/BlockLockCheckEvent.html",
       "javadoc": "Called when the server tries to check the lock on a lockable block entity. See setResult(Result) to change behavior",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/block/BlockLockCheckEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/block/BlockLockCheckEvent.html",
       "name": "BlockLockCheckEvent",
       "source": "paper"
     },
@@ -1928,7 +1928,7 @@
         ]
       },
       "href": "io/papermc/paper/event/block/BlockPreDispenseEvent.html",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/block/BlockPreDispenseEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/block/BlockPreDispenseEvent.html",
       "name": "BlockPreDispenseEvent",
       "source": "paper"
     },
@@ -2210,7 +2210,7 @@
       },
       "href": "io/papermc/paper/event/player/CartographyItemEvent.html",
       "javadoc": "Called when the recipe of an Item is completed inside a cartography table.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/CartographyItemEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/CartographyItemEvent.html",
       "name": "CartographyItemEvent",
       "source": "paper"
     },
@@ -2272,7 +2272,7 @@
       },
       "href": "io/papermc/paper/event/player/ChatEvent.html",
       "javadoc": "An event fired when a Player sends a chat message to the server.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/ChatEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/ChatEvent.html",
       "name": "ChatEvent",
       "source": "paper"
     },
@@ -2416,7 +2416,7 @@
       },
       "href": "io/papermc/paper/event/packet/ClientTickEndEvent.html",
       "javadoc": "Called when a minecraft:client_tick_end packet is received by the server.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/packet/ClientTickEndEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/packet/ClientTickEndEvent.html",
       "name": "ClientTickEndEvent",
       "source": "paper"
     },
@@ -2452,7 +2452,7 @@
       },
       "href": "com/destroystokyo/paper/event/brigadier/CommandRegisteredEvent.html",
       "javadoc": "Fired anytime the server synchronizes Bukkit commands to Brigadier. Allows a plugin to control the command node structure for its commands. This is done at Plugin Enable time after commands have been registered, but may also run at a later point in the server lifetime due to plugins, a server reload, etc.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/brigadier/CommandRegisteredEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/brigadier/CommandRegisteredEvent.html",
       "name": "CommandRegisteredEvent",
       "source": "paper"
     },
@@ -2479,7 +2479,7 @@
       },
       "href": "io/papermc/paper/event/block/CompostItemEvent.html",
       "javadoc": "Called when an item is about to be composted by a hopper. To prevent hoppers from moving items into composters, cancel the InventoryMoveItemEvent.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/block/CompostItemEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/block/CompostItemEvent.html",
       "name": "CompostItemEvent",
       "source": "paper"
     },
@@ -2596,7 +2596,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/CreeperIgniteEvent.html",
       "javadoc": "Called when a Creeper is ignited either by a flint and steel, Creeper.ignite() or Creeper.setIgnited(boolean).",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/CreeperIgniteEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/CreeperIgniteEvent.html",
       "name": "CreeperIgniteEvent",
       "source": "paper"
     },
@@ -2676,7 +2676,7 @@
       },
       "href": "io/papermc/paper/event/block/DragonEggFormEvent.html",
       "javadoc": "Called when the EnderDragon is defeated (killed) in a DragonBattle, causing a Material.DRAGON_EGG (more formally: BlockGrowEvent.getNewState()) to possibly appear depending on BlockGrowEvent.isCancelled(). This event might be cancelled by default depending on e.g. DragonBattle.hasBeenPreviouslyKilled() and server configuration.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/block/DragonEggFormEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/block/DragonEggFormEvent.html",
       "name": "DragonEggFormEvent",
       "source": "paper"
     },
@@ -2706,7 +2706,7 @@
       },
       "href": "io/papermc/paper/event/entity/ElderGuardianAppearanceEvent.html",
       "javadoc": "Is called when an ElderGuardian appears in front of a Player.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/ElderGuardianAppearanceEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/ElderGuardianAppearanceEvent.html",
       "name": "ElderGuardianAppearanceEvent",
       "source": "paper"
     },
@@ -2792,7 +2792,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/EnderDragonFireballHitEvent.html",
       "javadoc": "Fired when a DragonFireball collides with a block/entity and spawns an AreaEffectCloud",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/EnderDragonFireballHitEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/EnderDragonFireballHitEvent.html",
       "name": "EnderDragonFireballHitEvent",
       "source": "paper"
     },
@@ -2820,7 +2820,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/EnderDragonFlameEvent.html",
       "javadoc": "Fired when an EnderDragon spawns an AreaEffectCloud by shooting flames",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/EnderDragonFlameEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/EnderDragonFlameEvent.html",
       "name": "EnderDragonFlameEvent",
       "source": "paper"
     },
@@ -2847,7 +2847,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/EnderDragonShootFireballEvent.html",
       "javadoc": "Fired when an EnderDragon shoots a fireball",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/EnderDragonShootFireballEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/EnderDragonShootFireballEvent.html",
       "name": "EnderDragonShootFireballEvent",
       "source": "paper"
     },
@@ -2877,7 +2877,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/EndermanAttackPlayerEvent.html",
       "javadoc": "Fired when an Enderman determines if it should attack a player or not. Starts off cancelled if the player is wearing a pumpkin head or is not looking at the Enderman, according to Vanilla rules.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/EndermanAttackPlayerEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/EndermanAttackPlayerEvent.html",
       "name": "EndermanAttackPlayerEvent",
       "source": "paper"
     },
@@ -2904,7 +2904,7 @@
         ]
       },
       "href": "com/destroystokyo/paper/event/entity/EndermanEscapeEvent.html",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/EndermanEscapeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/EndermanEscapeEvent.html",
       "name": "EndermanEscapeEvent",
       "source": "paper"
     },
@@ -2992,7 +2992,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/EntityAddToWorldEvent.html",
       "javadoc": "Fired any time an entity is being added to the world for any reason (including a chunk loading). Not to be confused with CreatureSpawnEvent",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/EntityAddToWorldEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/EntityAddToWorldEvent.html",
       "name": "EntityAddToWorldEvent",
       "source": "paper"
     },
@@ -3047,7 +3047,7 @@
       },
       "href": "io/papermc/paper/event/entity/EntityAttemptSmashAttackEvent.html",
       "javadoc": "Called when an entity attempts to perform a smash attack.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/EntityAttemptSmashAttackEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/EntityAttemptSmashAttackEvent.html",
       "name": "EntityAttemptSmashAttackEvent",
       "source": "paper"
     },
@@ -3073,7 +3073,7 @@
       },
       "href": "io/papermc/paper/event/entity/EntityAttemptSpinAttackEvent.html",
       "javadoc": "Called when a LivingEntity attempts to perform an automatic spin attack against a target entity.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/EntityAttemptSpinAttackEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/EntityAttemptSpinAttackEvent.html",
       "name": "EntityAttemptSpinAttackEvent",
       "source": "paper"
     },
@@ -3219,7 +3219,7 @@
       },
       "href": "io/papermc/paper/event/entity/EntityCollideWithEntityEvent.html",
       "javadoc": "Fired when two entities collide with each other. If cancelled, the entities won't get pushed away from each other. Note that even if cancelled, the client may still run its own collision unless disabled via player teams.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/EntityCollideWithEntityEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/EntityCollideWithEntityEvent.html",
       "name": "EntityCollideWithEntityEvent",
       "source": "paper"
     },
@@ -3337,7 +3337,7 @@
       },
       "href": "io/papermc/paper/event/entity/EntityCompostItemEvent.html",
       "javadoc": "Called when an item is about to be composted by an entity.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/EntityCompostItemEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/EntityCompostItemEvent.html",
       "name": "EntityCompostItemEvent",
       "source": "paper"
     },
@@ -3368,7 +3368,7 @@
       },
       "href": "io/papermc/paper/event/entity/EntityConstructEvent.html",
       "javadoc": "Called just before an Entity spawns due to a pattern of blocks being constructed (golems, the wither, etc.) Note: This event is fired before EntitySpawnEvent, before the entity is added to the world, the success of this event does not guarantee the entity will actually spawn.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/EntityConstructEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/EntityConstructEvent.html",
       "name": "EntityConstructEvent",
       "source": "paper"
     },
@@ -3521,7 +3521,7 @@
       },
       "href": "io/papermc/paper/event/entity/EntityDamageItemEvent.html",
       "javadoc": "Called when an item on or used by an entity takes durability damage as a result of being hit/used. NOTE: default vanilla behaviour dictates that armor/tools picked up by mobs do not take damage (except via Thorns).",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/EntityDamageItemEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/EntityDamageItemEvent.html",
       "name": "EntityDamageItemEvent",
       "source": "paper"
     },
@@ -3638,7 +3638,7 @@
       },
       "href": "io/papermc/paper/event/entity/EntityDyeEvent.html",
       "javadoc": "Called when an entity is dyed. Currently, this is called for Sheep being dyed, and Wolf/Cat collars being dyed.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/EntityDyeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/EntityDyeEvent.html",
       "name": "EntityDyeEvent",
       "source": "paper"
     },
@@ -3665,7 +3665,7 @@
       },
       "href": "io/papermc/paper/event/entity/EntityEffectTickEvent.html",
       "javadoc": "An event that is triggered when an entity receives a potion effect instantly or when the potion effect is applied on each tick (e.g. every 25 ticks for Poison level 1). For example, this event may be called when an entity regenerates health or takes poison damage as a result of a potion effect.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/EntityEffectTickEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/EntityEffectTickEvent.html",
       "name": "EntityEffectTickEvent",
       "source": "paper"
     },
@@ -3752,7 +3752,7 @@
       },
       "href": "io/papermc/paper/event/entity/EntityEquipmentChangedEvent.html",
       "javadoc": "Called whenever a change to an entity's equipment has been detected. This event is called after effects from attribute modifiers and enchantments have been updated. Examples of actions that can trigger this event: An entity being added to a world. A player logging in. The durability of an equipment item changing. A dispenser equipping an item onto an entity. An entity picking up an armor or weapon item from the ground. A player changing their equipped armor. A player changes their currently held item.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/EntityEquipmentChangedEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/EntityEquipmentChangedEvent.html",
       "name": "EntityEquipmentChangedEvent",
       "source": "paper"
     },
@@ -3863,7 +3863,7 @@
       },
       "href": "io/papermc/paper/event/entity/EntityFertilizeEggEvent.html",
       "javadoc": "Called when two entities mate and the mating process results in a fertilization. Fertilization differs from normal breeding, as represented by the EntityBreedEvent, as it does not result in the immediate creation of the child entity in the world. An example of this would be: A frog being marked as \"is_pregnant\" and laying Material.FROGSPAWN later. Sniffers producing the Material.SNIFFER_EGG item, which needs to be placed before it can begin to hatch. A turtle being marked with \"HasEgg\" and laying a Material.TURTLE_EGG later. The event hence only exposes the two parent entities in the fertilization process and cannot provide the child entity, as it will only exist at a later point in time.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/EntityFertilizeEggEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/EntityFertilizeEggEvent.html",
       "name": "EntityFertilizeEggEvent",
       "source": "paper"
     },
@@ -3890,7 +3890,7 @@
       },
       "href": "io/papermc/paper/event/entity/EntityIgniteEvent.html",
       "javadoc": "Called when an entity is ignited often by fire or redstone power.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/EntityIgniteEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/EntityIgniteEvent.html",
       "name": "EntityIgniteEvent",
       "source": "paper"
     },
@@ -3916,7 +3916,7 @@
       },
       "href": "io/papermc/paper/event/entity/EntityInsideBlockEvent.html",
       "javadoc": "Called when an entity enters the hitbox of a block. Only called for blocks that react when an entity is inside. If cancelled, any action that would have resulted from that entity being in the block will not happen (such as extinguishing an entity in a cauldron). Blocks this is currently called for: Big dripleaf Bubble column Buttons Cactus Campfire Cauldron Crops End Gateway Ender Portal Eye blossom Fires Frogspawn Honey Hopper Detector rails Nether portals Pitcher crop Powdered snow Pressure plates Sweet berry bush Tripwire Waterlily Web Wither rose",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/EntityInsideBlockEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/EntityInsideBlockEvent.html",
       "name": "EntityInsideBlockEvent",
       "source": "paper"
     },
@@ -3975,7 +3975,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/EntityJumpEvent.html",
       "javadoc": "Called when an entity jumps Cancelling the event will stop the entity from jumping",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/EntityJumpEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/EntityJumpEvent.html",
       "name": "EntityJumpEvent",
       "source": "paper"
     },
@@ -4006,7 +4006,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/EntityKnockbackByEntityEvent.html",
       "javadoc": "Fired when an Entity is knocked back by the hit of another Entity. The acceleration vector can be modified. If this event is cancelled, the entity is not knocked back.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/EntityKnockbackByEntityEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/EntityKnockbackByEntityEvent.html",
       "name": "EntityKnockbackByEntityEvent",
       "source": "paper"
     },
@@ -4065,7 +4065,7 @@
       },
       "href": "io/papermc/paper/event/entity/EntityKnockbackEvent.html",
       "javadoc": "Called when an entity receives knockback.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/EntityKnockbackEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/EntityKnockbackEvent.html",
       "name": "EntityKnockbackEvent",
       "source": "paper"
     },
@@ -4121,7 +4121,7 @@
       },
       "href": "io/papermc/paper/event/entity/EntityLoadCrossbowEvent.html",
       "javadoc": "Called when a LivingEntity loads a crossbow with a projectile.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/EntityLoadCrossbowEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/EntityLoadCrossbowEvent.html",
       "name": "EntityLoadCrossbowEvent",
       "source": "paper"
     },
@@ -4149,7 +4149,7 @@
       },
       "href": "io/papermc/paper/event/entity/EntityLungeEvent.html",
       "javadoc": "Called when a living entity tries to lunge with a spear.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/EntityLungeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/EntityLungeEvent.html",
       "name": "EntityLungeEvent",
       "source": "paper"
     },
@@ -4209,7 +4209,7 @@
       },
       "href": "io/papermc/paper/event/entity/EntityMoveEvent.html",
       "javadoc": "Holds information for living entity movement events Does not fire for players; use PlayerMoveEvent for player movement.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/EntityMoveEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/EntityMoveEvent.html",
       "name": "EntityMoveEvent",
       "source": "paper"
     },
@@ -4241,7 +4241,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/EntityPathfindEvent.html",
       "javadoc": "Fired when an Entity decides to start moving towards a location. This event does not fire for the entities actual movement. Only when it is choosing to start moving to a location.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/EntityPathfindEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/EntityPathfindEvent.html",
       "name": "EntityPathfindEvent",
       "source": "paper"
     },
@@ -4419,7 +4419,7 @@
       },
       "href": "io/papermc/paper/event/entity/EntityPortalReadyEvent.html",
       "javadoc": "Called when an entity is ready to be teleported by a plugin. Currently, this is only called after the required ticks have passed for a Nether Portal. Cancelling this event resets the entity's readiness regarding the current portal.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/EntityPortalReadyEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/EntityPortalReadyEvent.html",
       "name": "EntityPortalReadyEvent",
       "source": "paper"
     },
@@ -4506,7 +4506,7 @@
       },
       "href": "io/papermc/paper/event/entity/EntityPushedByEntityAttackEvent.html",
       "javadoc": "Fired when an entity is pushed by another entity's attack. The acceleration vector can be modified. If this event is cancelled, the entity will not get pushed. Note: Some entities might trigger this multiple times on the same entity as multiple acceleration calculations are done.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/EntityPushedByEntityAttackEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/EntityPushedByEntityAttackEvent.html",
       "name": "EntityPushedByEntityAttackEvent",
       "source": "paper"
     },
@@ -4590,7 +4590,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/EntityRemoveFromWorldEvent.html",
       "javadoc": "Fired any time an entity is being removed from a world for any reason (including a chunk unloading). Note: The entity is updated prior to this event being called, as such, the entity's world may not be equal to getWorld().",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/EntityRemoveFromWorldEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/EntityRemoveFromWorldEvent.html",
       "name": "EntityRemoveFromWorldEvent",
       "source": "paper"
     },
@@ -4852,7 +4852,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/EntityTeleportEndGatewayEvent.html",
       "javadoc": "Fired any time an entity attempts to teleport in an end gateway",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/EntityTeleportEndGatewayEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/EntityTeleportEndGatewayEvent.html",
       "name": "EntityTeleportEndGatewayEvent",
       "source": "paper"
     },
@@ -4940,7 +4940,7 @@
       },
       "href": "io/papermc/paper/event/entity/EntityToggleSitEvent.html",
       "javadoc": "Is called when an entity sits down or stands up.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/EntityToggleSitEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/EntityToggleSitEvent.html",
       "name": "EntityToggleSitEvent",
       "source": "paper"
     },
@@ -5061,7 +5061,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/EntityZapEvent.html",
       "javadoc": "Fired when lightning strikes an entity",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/EntityZapEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/EntityZapEvent.html",
       "name": "EntityZapEvent",
       "source": "paper"
     },
@@ -5174,7 +5174,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/ExperienceOrbMergeEvent.html",
       "javadoc": "Fired anytime the server is about to merge 2 experience orbs into one",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/ExperienceOrbMergeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/ExperienceOrbMergeEvent.html",
       "name": "ExperienceOrbMergeEvent",
       "source": "paper"
     },
@@ -5233,7 +5233,7 @@
       },
       "href": "com/destroystokyo/paper/event/profile/FillProfileEvent.html",
       "javadoc": "Fired once a profiles additional properties (such as textures) has been filled",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/profile/FillProfileEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/profile/FillProfileEvent.html",
       "name": "FillProfileEvent",
       "source": "paper"
     },
@@ -5290,7 +5290,7 @@
       },
       "href": "io/papermc/paper/event/entity/FishHookStateChangeEvent.html",
       "javadoc": "Called just before a FishHook's FishHook.HookState is changed. If you want to monitor a player's fishing state transition, you can use PlayerFishEvent.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/FishHookStateChangeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/FishHookStateChangeEvent.html",
       "name": "FishHookStateChangeEvent",
       "source": "paper"
     },
@@ -5578,7 +5578,7 @@
       },
       "href": "com/destroystokyo/paper/event/server/GS4QueryEvent.html",
       "javadoc": "This event is fired if server is getting queried over GS4 Query protocol. Adapted from Velocity's ProxyQueryEvent",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/server/GS4QueryEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/server/GS4QueryEvent.html",
       "name": "GS4QueryEvent",
       "source": "paper"
     },
@@ -5783,7 +5783,7 @@
         ]
       },
       "href": "com/destroystokyo/paper/event/player/IllegalPacketEvent.html",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/player/IllegalPacketEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/player/IllegalPacketEvent.html",
       "name": "IllegalPacketEvent",
       "source": "paper"
     },
@@ -6097,7 +6097,7 @@
       },
       "href": "io/papermc/paper/event/inventory/ItemCraftedEvent.html",
       "javadoc": "Called when a player picks up a crafted item from the result slot of a crafting grid.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/inventory/ItemCraftedEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/inventory/ItemCraftedEvent.html",
       "name": "ItemCraftedEvent",
       "source": "paper"
     },
@@ -6219,7 +6219,7 @@
       },
       "href": "io/papermc/paper/event/entity/ItemTransportingEntityValidateTargetEvent.html",
       "javadoc": "Called when an item-transporting entity (typically a CopperGolem, although other entities may be possible through non-API means) is searching for or validating an existing target container block for taking or depositing items. This may be called multiple times per entity per tick, so listeners should be careful to implement checks in an efficient manner.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/ItemTransportingEntityValidateTargetEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/ItemTransportingEntityValidateTargetEvent.html",
       "name": "ItemTransportingEntityValidateTargetEvent",
       "source": "paper"
     },
@@ -6383,7 +6383,7 @@
       },
       "href": "com/destroystokyo/paper/event/profile/LookupProfileEvent.html",
       "javadoc": "Allows a plugin to be notified anytime AFTER a Profile has been looked up from the Mojang API This is an opportunity to view the response and potentially cache things. No guarantees are made about thread execution context for this event. If you need to know, check Event.isAsynchronous()",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/profile/LookupProfileEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/profile/LookupProfileEvent.html",
       "name": "LookupProfileEvent",
       "source": "paper"
     },
@@ -6412,7 +6412,7 @@
         ]
       },
       "href": "com/destroystokyo/paper/loottable/LootableInventoryReplenishEvent.html",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/loottable/LootableInventoryReplenishEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/loottable/LootableInventoryReplenishEvent.html",
       "name": "LootableInventoryReplenishEvent",
       "source": "paper"
     },
@@ -6554,7 +6554,7 @@
       },
       "href": "com/destroystokyo/paper/event/server/PaperServerListPingEvent.html",
       "javadoc": "Extended version of ServerListPingEvent that allows full control of the response sent to the client.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/server/PaperServerListPingEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/server/PaperServerListPingEvent.html",
       "name": "PaperServerListPingEvent",
       "source": "paper"
     },
@@ -6582,7 +6582,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/PhantomPreSpawnEvent.html",
       "javadoc": "Called when a phantom is spawned for an exhausted player",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/PhantomPreSpawnEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/PhantomPreSpawnEvent.html",
       "name": "PhantomPreSpawnEvent",
       "source": "paper"
     },
@@ -6695,7 +6695,7 @@
       },
       "href": "com/destroystokyo/paper/event/player/PlayerAdvancementCriterionGrantEvent.html",
       "javadoc": "Called after a player is granted a criteria in an advancement. If cancelled the criteria will be revoked.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/player/PlayerAdvancementCriterionGrantEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/player/PlayerAdvancementCriterionGrantEvent.html",
       "name": "PlayerAdvancementCriterionGrantEvent",
       "source": "paper"
     },
@@ -6813,7 +6813,7 @@
       },
       "href": "com/destroystokyo/paper/event/player/PlayerArmorChangeEvent.html",
       "javadoc": "Called when the player themselves change their armor items Not currently called for environmental factors though it MAY BE IN THE FUTURE",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/player/PlayerArmorChangeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/player/PlayerArmorChangeEvent.html",
       "name": "PlayerArmorChangeEvent",
       "source": "paper"
     },
@@ -6873,7 +6873,7 @@
         ]
       },
       "href": "io/papermc/paper/event/player/PlayerArmSwingEvent.html",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerArmSwingEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerArmSwingEvent.html",
       "name": "PlayerArmSwingEvent",
       "source": "paper"
     },
@@ -6904,7 +6904,7 @@
       },
       "href": "com/destroystokyo/paper/event/player/PlayerAttackEntityCooldownResetEvent.html",
       "javadoc": "Called when processing a player's attack on an entity when the player's attack strength cooldown is reset.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/player/PlayerAttackEntityCooldownResetEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/player/PlayerAttackEntityCooldownResetEvent.html",
       "name": "PlayerAttackEntityCooldownResetEvent",
       "source": "paper"
     },
@@ -6962,7 +6962,7 @@
         ]
       },
       "href": "io/papermc/paper/event/player/PlayerBedFailEnterEvent.html",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerBedFailEnterEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerBedFailEnterEvent.html",
       "name": "PlayerBedFailEnterEvent",
       "source": "paper"
     },
@@ -7196,7 +7196,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerChangeBeaconEffectEvent.html",
       "javadoc": "Called when a player sets the effect for a beacon",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerChangeBeaconEffectEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerChangeBeaconEffectEvent.html",
       "name": "PlayerChangeBeaconEffectEvent",
       "source": "paper"
     },
@@ -7383,7 +7383,7 @@
       },
       "href": "io/papermc/paper/event/packet/PlayerChunkLoadEvent.html",
       "javadoc": "Is called when a Player receives a Chunk Can for example be used for spawning a fake entity when the player receives a chunk. Should only be used for packet/clientside related stuff. Not intended for modifying server side state.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/packet/PlayerChunkLoadEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/packet/PlayerChunkLoadEvent.html",
       "name": "PlayerChunkLoadEvent",
       "source": "paper"
     },
@@ -7409,7 +7409,7 @@
       },
       "href": "io/papermc/paper/event/packet/PlayerChunkUnloadEvent.html",
       "javadoc": "Is called when a Player receives a chunk unload packet. Should only be used for packet/clientside related stuff. Not intended for modifying server side.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/packet/PlayerChunkUnloadEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/packet/PlayerChunkUnloadEvent.html",
       "name": "PlayerChunkUnloadEvent",
       "source": "paper"
     },
@@ -7440,7 +7440,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerClientLoadedWorldEvent.html",
       "javadoc": "Called when a player is marked as loaded. This either happens when the player notifies the server after loading the world (closing the downloading terrain screen) or when the player has not done so for 60 ticks after joining the server or respawning.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerClientLoadedWorldEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerClientLoadedWorldEvent.html",
       "name": "PlayerClientLoadedWorldEvent",
       "source": "paper"
     },
@@ -7467,7 +7467,7 @@
       },
       "href": "com/destroystokyo/paper/event/player/PlayerClientOptionsChangeEvent.html",
       "javadoc": "Called when the player changes their client settings",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/player/PlayerClientOptionsChangeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/player/PlayerClientOptionsChangeEvent.html",
       "name": "PlayerClientOptionsChangeEvent",
       "source": "paper"
     },
@@ -7496,7 +7496,7 @@
       },
       "href": "io/papermc/paper/event/connection/configuration/PlayerCodeOfConductSendEvent.html",
       "javadoc": "This event is called when the code of conduct is potentially sent to the player.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/connection/configuration/PlayerCodeOfConductSendEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/connection/configuration/PlayerCodeOfConductSendEvent.html",
       "name": "PlayerCodeOfConductSendEvent",
       "source": "paper"
     },
@@ -7588,7 +7588,7 @@
       },
       "href": "com/destroystokyo/paper/event/player/PlayerConnectionCloseEvent.html",
       "javadoc": "This event is invoked when a player has disconnected. It is guaranteed that, if the server is in online-mode, that the provided uuid and username have been validated. The event is invoked for players who have not yet logged into the world, whereas PlayerQuitEvent is only invoked on players who have logged into the world. The event is invoked for players who have already logged into the world, although whether or not the player exists in the world at the time of firing is undefined. (That is, whether the plugin can retrieve a Player object using the event parameters is undefined). However, it is guaranteed that this event is invoked AFTER PlayerQuitEvent, if the player has already logged into the world. This event is guaranteed to never fire unless AsyncPlayerPreLoginEvent has been fired beforehand, and this event may not be called in parallel with AsyncPlayerPreLoginEvent for the same connection. Cancelling the AsyncPlayerPreLoginEvent guarantees the corresponding PlayerConnectionCloseEvent is never called. The event may be invoked asynchronously or synchronously. Plugins should check Event.isAsynchronous() and handle accordingly.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/player/PlayerConnectionCloseEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/player/PlayerConnectionCloseEvent.html",
       "name": "PlayerConnectionCloseEvent",
       "source": "paper"
     },
@@ -7619,7 +7619,7 @@
       },
       "href": "io/papermc/paper/event/connection/configuration/PlayerConnectionInitialConfigureEvent.html",
       "javadoc": "Indicates that this player is being configured for the first time, meaning that the connection will start being configured automatically",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/connection/configuration/PlayerConnectionInitialConfigureEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/connection/configuration/PlayerConnectionInitialConfigureEvent.html",
       "name": "PlayerConnectionInitialConfigureEvent",
       "source": "paper"
     },
@@ -7648,7 +7648,7 @@
       },
       "href": "io/papermc/paper/event/connection/configuration/PlayerConnectionReconfigureEvent.html",
       "javadoc": "Indicates that this player is being reconfigured, meaning that this connection will be held in the configuration stage unless kicked out through PlayerConfigurationConnection.completeReconfiguration()",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/connection/configuration/PlayerConnectionReconfigureEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/connection/configuration/PlayerConnectionReconfigureEvent.html",
       "name": "PlayerConnectionReconfigureEvent",
       "source": "paper"
     },
@@ -7679,7 +7679,7 @@
       },
       "href": "io/papermc/paper/event/connection/PlayerConnectionValidateLoginEvent.html",
       "javadoc": "Validates whether a player connection is able to log in. Called when a player is attempting to log in for the first time, or is finishing up being configured. However, these underlying connection types are not guaranteed to be stable across versions. Note: Since 1.21.7, during these phases, the connection is either PlayerLoginConnection or PlayerConfigurationConnection, allowing access to phase-specific API.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/connection/PlayerConnectionValidateLoginEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/connection/PlayerConnectionValidateLoginEvent.html",
       "name": "PlayerConnectionValidateLoginEvent",
       "source": "paper"
     },
@@ -7707,7 +7707,7 @@
       "abstract": true,
       "href": "io/papermc/paper/event/player/PlayerCustomClickEvent.html",
       "javadoc": "This event is fired for any custom click events.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerCustomClickEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerCustomClickEvent.html",
       "name": "PlayerCustomClickEvent",
       "source": "paper"
     },
@@ -7797,7 +7797,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerDeepSleepEvent.html",
       "javadoc": "Called when a player has slept long enough to count as passing the night/storm. Cancelling this event will prevent the player from being counted as deeply sleeping unless they exit and re-enter the bed.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerDeepSleepEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerDeepSleepEvent.html",
       "name": "PlayerDeepSleepEvent",
       "source": "paper"
     },
@@ -7909,7 +7909,7 @@
       },
       "href": "com/destroystokyo/paper/event/player/PlayerElytraBoostEvent.html",
       "javadoc": "Fired when a player boosts elytra flight with a firework",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/player/PlayerElytraBoostEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/player/PlayerElytraBoostEvent.html",
       "name": "PlayerElytraBoostEvent",
       "source": "paper"
     },
@@ -8023,7 +8023,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerFailMoveEvent.html",
       "javadoc": "Runs when a player attempts to move, but is prevented from doing so by the server",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerFailMoveEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerFailMoveEvent.html",
       "name": "PlayerFailMoveEvent",
       "source": "paper"
     },
@@ -8084,7 +8084,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerFlowerPotManipulateEvent.html",
       "javadoc": "Called when a player places an item in or takes an item out of a flowerpot.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerFlowerPotManipulateEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerFlowerPotManipulateEvent.html",
       "name": "PlayerFlowerPotManipulateEvent",
       "source": "paper"
     },
@@ -8140,7 +8140,7 @@
       },
       "href": "com/destroystokyo/paper/event/player/PlayerHandshakeEvent.html",
       "javadoc": "This event is fired during a player handshake. If there are no listeners listening to this event, the logic default to your server platform will be run. WARNING: TAMPERING WITH THIS EVENT CAN BE DANGEROUS",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/player/PlayerHandshakeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/player/PlayerHandshakeEvent.html",
       "name": "PlayerHandshakeEvent",
       "source": "paper"
     },
@@ -8261,7 +8261,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerInsertLecternBookEvent.html",
       "javadoc": "This event is called when a player clicks on a lectern to insert a book. If this event is cancelled the player will keep the book and the lectern will remain empty.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerInsertLecternBookEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerInsertLecternBookEvent.html",
       "name": "PlayerInsertLecternBookEvent",
       "source": "paper"
     },
@@ -8378,7 +8378,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerInventorySlotChangeEvent.html",
       "javadoc": "Called when a slot contents change in a player's inventory.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerInventorySlotChangeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerInventorySlotChangeEvent.html",
       "name": "PlayerInventorySlotChangeEvent",
       "source": "paper"
     },
@@ -8468,7 +8468,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerItemCooldownEvent.html",
       "javadoc": "Fired when a player receives an item cooldown when using an item.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerItemCooldownEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerItemCooldownEvent.html",
       "name": "PlayerItemCooldownEvent",
       "source": "paper"
     },
@@ -8529,7 +8529,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerItemFrameChangeEvent.html",
       "javadoc": "Called when an ItemFrame is having an item rotated, added, or removed from it.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerItemFrameChangeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerItemFrameChangeEvent.html",
       "name": "PlayerItemFrameChangeEvent",
       "source": "paper"
     },
@@ -8558,7 +8558,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerItemGroupCooldownEvent.html",
       "javadoc": "Fired when a player receives an item cooldown.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerItemGroupCooldownEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerItemGroupCooldownEvent.html",
       "name": "PlayerItemGroupCooldownEvent",
       "source": "paper"
     },
@@ -8676,7 +8676,7 @@
       },
       "href": "com/destroystokyo/paper/event/player/PlayerJumpEvent.html",
       "javadoc": "Called when the server detects the player is jumping. Added to avoid the overhead and special case logic that many plugins use when checking for jumps via PlayerMoveEvent, this event is fired whenever the server detects that the player is jumping.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/player/PlayerJumpEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/player/PlayerJumpEvent.html",
       "name": "PlayerJumpEvent",
       "source": "paper"
     },
@@ -8735,7 +8735,7 @@
       },
       "href": "com/destroystokyo/paper/event/player/PlayerLaunchProjectileEvent.html",
       "javadoc": "Called when a player shoots a projectile. Notably this event is not called for arrows as the player does not launch them, rather shoots them with the help of a bow or crossbow. A plugin may listen to EntityShootBowEvent for these actions instead.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/player/PlayerLaunchProjectileEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/player/PlayerLaunchProjectileEvent.html",
       "name": "PlayerLaunchProjectileEvent",
       "source": "paper"
     },
@@ -8792,7 +8792,7 @@
         ]
       },
       "href": "io/papermc/paper/event/player/PlayerLecternPageChangeEvent.html",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerLecternPageChangeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerLecternPageChangeEvent.html",
       "name": "PlayerLecternPageChangeEvent",
       "source": "paper"
     },
@@ -8937,7 +8937,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerLoomPatternSelectEvent.html",
       "javadoc": "Called when a player selects a banner pattern in a loom inventory.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerLoomPatternSelectEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerLoomPatternSelectEvent.html",
       "name": "PlayerLoomPatternSelectEvent",
       "source": "paper"
     },
@@ -8965,7 +8965,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerMapFilledEvent.html",
       "javadoc": "Called when a player creates a filled map by right-clicking an empty map.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerMapFilledEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerMapFilledEvent.html",
       "name": "PlayerMapFilledEvent",
       "source": "paper"
     },
@@ -9022,7 +9022,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerNameEntityEvent.html",
       "javadoc": "Called when the player is attempting to rename a mob",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerNameEntityEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerNameEntityEvent.html",
       "name": "PlayerNameEntityEvent",
       "source": "paper"
     },
@@ -9052,7 +9052,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/PlayerNaturallySpawnCreaturesEvent.html",
       "javadoc": "Fired when the server is calculating what chunks to try to spawn monsters in every Monster Spawn Tick event",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/PlayerNaturallySpawnCreaturesEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/PlayerNaturallySpawnCreaturesEvent.html",
       "name": "PlayerNaturallySpawnCreaturesEvent",
       "source": "paper"
     },
@@ -9080,7 +9080,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerOpenSignEvent.html",
       "javadoc": "Called when a player begins editing a sign's text. Cancelling this event stops the sign editing menu from opening.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerOpenSignEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerOpenSignEvent.html",
       "name": "PlayerOpenSignEvent",
       "source": "paper"
     },
@@ -9109,7 +9109,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerPickBlockEvent.html",
       "javadoc": "Event that is fired when a player uses the pick item functionality on a block (middle-clicking a block to get the appropriate item). After the handling of this event, the contents of the source and the target slot will be swapped, and the currently selected hotbar slot of the player will be set to the target slot.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerPickBlockEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerPickBlockEvent.html",
       "name": "PlayerPickBlockEvent",
       "source": "paper"
     },
@@ -9138,7 +9138,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerPickEntityEvent.html",
       "javadoc": "Event that is fired when a player uses the pick item functionality on an entity (middle-clicking an entity to get the appropriate item). After the handling of this event, the contents of the source and the target slot will be swapped, and the currently selected hotbar slot of the player will be set to the target slot.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerPickEntityEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerPickEntityEvent.html",
       "name": "PlayerPickEntityEvent",
       "source": "paper"
     },
@@ -9168,7 +9168,7 @@
       "abstract": true,
       "href": "io/papermc/paper/event/player/PlayerPickItemEvent.html",
       "javadoc": "Event that is fired when a player uses the pick item functionality (middle-clicking a block or entity to get the appropriate item). After the handling of this event, the contents of the source and the target slot will be swapped, and the currently selected hotbar slot of the player will be set to the target slot.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerPickItemEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerPickItemEvent.html",
       "name": "PlayerPickItemEvent",
       "source": "paper"
     },
@@ -9224,7 +9224,7 @@
       },
       "href": "com/destroystokyo/paper/event/player/PlayerPickupExperienceEvent.html",
       "javadoc": "Fired when a player is attempting to pick up an experience orb",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/player/PlayerPickupExperienceEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/player/PlayerPickupExperienceEvent.html",
       "name": "PlayerPickupExperienceEvent",
       "source": "paper"
     },
@@ -9314,7 +9314,7 @@
       },
       "href": "com/destroystokyo/paper/event/player/PlayerPostRespawnEvent.html",
       "javadoc": "Fired after a player has respawned",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/player/PlayerPostRespawnEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/player/PlayerPostRespawnEvent.html",
       "name": "PlayerPostRespawnEvent",
       "source": "paper"
     },
@@ -9378,7 +9378,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerPurchaseEvent.html",
       "javadoc": "Called when a player trades with a standalone merchant GUI.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerPurchaseEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerPurchaseEvent.html",
       "name": "PlayerPurchaseEvent",
       "source": "paper"
     },
@@ -9438,7 +9438,7 @@
       },
       "href": "com/destroystokyo/paper/event/player/PlayerReadyArrowEvent.html",
       "javadoc": "Called when a player is firing a bow and the server is choosing an arrow to use.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/player/PlayerReadyArrowEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/player/PlayerReadyArrowEvent.html",
       "name": "PlayerReadyArrowEvent",
       "source": "paper"
     },
@@ -9466,7 +9466,7 @@
       },
       "href": "com/destroystokyo/paper/event/player/PlayerRecipeBookClickEvent.html",
       "javadoc": "Called when a player clicks a recipe in the recipe book",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/player/PlayerRecipeBookClickEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/player/PlayerRecipeBookClickEvent.html",
       "name": "PlayerRecipeBookClickEvent",
       "source": "paper"
     },
@@ -9697,7 +9697,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerServerFullCheckEvent.html",
       "javadoc": "Fires when computing if a server is currently considered full for a player.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerServerFullCheckEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerServerFullCheckEvent.html",
       "name": "PlayerServerFullCheckEvent",
       "source": "paper"
     },
@@ -9756,7 +9756,7 @@
       },
       "href": "com/destroystokyo/paper/event/player/PlayerSetSpawnEvent.html",
       "javadoc": "Called when a player's spawn is set, either by themselves or otherwise. Cancelling this event will prevent the spawn from being set.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/player/PlayerSetSpawnEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/player/PlayerSetSpawnEvent.html",
       "name": "PlayerSetSpawnEvent",
       "source": "paper"
     },
@@ -9813,7 +9813,7 @@
       },
       "href": "io/papermc/paper/event/block/PlayerShearBlockEvent.html",
       "javadoc": "Called when a player uses shears on a block. This event is not called when a player breaks blocks with shears, but rather when a player uses the shears on a block to collect drops from it and/or modify its state. Examples include shearing a pumpkin to turn it into a carved pumpkin or shearing a beehive to get honeycomb.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/block/PlayerShearBlockEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/block/PlayerShearBlockEvent.html",
       "name": "PlayerShearBlockEvent",
       "source": "paper"
     },
@@ -9871,7 +9871,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerShieldDisableEvent.html",
       "javadoc": "Called whenever a players shield is disabled due to an attack from another entity that was capable of disabling the shield. This, most commonly, may be another player attacking with an axe. Notably, this even is distinct from a PlayerItemCooldownEvent and will fire prior to the item going on cooldown. It follows that, if this event is cancelled, no PlayerItemCooldownEvent is called as the shield is never disabled in the first place.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerShieldDisableEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerShieldDisableEvent.html",
       "name": "PlayerShieldDisableEvent",
       "source": "paper"
     },
@@ -9929,7 +9929,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerSignCommandPreprocessEvent.html",
       "javadoc": "Called when a Player clicks a side on a sign that causes a command to run. This command is run with elevated permissions which allows players to access commands on signs they wouldn't normally be able to run.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerSignCommandPreprocessEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerSignCommandPreprocessEvent.html",
       "name": "PlayerSignCommandPreprocessEvent",
       "source": "paper"
     },
@@ -10043,7 +10043,7 @@
       },
       "href": "com/destroystokyo/paper/event/player/PlayerStartSpectatingEntityEvent.html",
       "javadoc": "Triggered when a player starts spectating an entity in spectator mode.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/player/PlayerStartSpectatingEntityEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/player/PlayerStartSpectatingEntityEvent.html",
       "name": "PlayerStartSpectatingEntityEvent",
       "source": "paper"
     },
@@ -10100,7 +10100,7 @@
         ]
       },
       "href": "io/papermc/paper/event/player/PlayerStonecutterRecipeSelectEvent.html",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerStonecutterRecipeSelectEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerStonecutterRecipeSelectEvent.html",
       "name": "PlayerStonecutterRecipeSelectEvent",
       "source": "paper"
     },
@@ -10128,7 +10128,7 @@
       },
       "href": "com/destroystokyo/paper/event/player/PlayerStopSpectatingEntityEvent.html",
       "javadoc": "Triggered when a player stops spectating an entity in spectator mode.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/player/PlayerStopSpectatingEntityEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/player/PlayerStopSpectatingEntityEvent.html",
       "name": "PlayerStopSpectatingEntityEvent",
       "source": "paper"
     },
@@ -10160,7 +10160,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerStopUsingItemEvent.html",
       "javadoc": "Called when the server detects a player stopping using an item. Examples of this are letting go of the interact button when holding a bow, an edible item, or a spyglass.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerStopUsingItemEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerStopUsingItemEvent.html",
       "name": "PlayerStopUsingItemEvent",
       "source": "paper"
     },
@@ -10217,7 +10217,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerSwapWithEquipmentSlotEvent.html",
       "javadoc": "Triggered when a Player swaps an item with an equipment slot.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerSwapWithEquipmentSlotEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerSwapWithEquipmentSlotEvent.html",
       "name": "PlayerSwapWithEquipmentSlotEvent",
       "source": "paper"
     },
@@ -10271,7 +10271,7 @@
       },
       "href": "com/destroystokyo/paper/event/player/PlayerTeleportEndGatewayEvent.html",
       "javadoc": "Fired when a teleport is triggered for an End Gateway",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/player/PlayerTeleportEndGatewayEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/player/PlayerTeleportEndGatewayEvent.html",
       "name": "PlayerTeleportEndGatewayEvent",
       "source": "paper"
     },
@@ -10330,7 +10330,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerToggleEntityAgeLockEvent.html",
       "javadoc": "Called when a player toggles the age lock of an entity using an item.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerToggleEntityAgeLockEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerToggleEntityAgeLockEvent.html",
       "name": "PlayerToggleEntityAgeLockEvent",
       "source": "paper"
     },
@@ -10445,7 +10445,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerTrackEntityEvent.html",
       "javadoc": "Is called when a Player tracks an Entity. If cancelled entity is not shown to the player and interaction in both directions is not possible. Adding or removing entities from the world at the point in time this event is called is completely unsupported and should be avoided.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerTrackEntityEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerTrackEntityEvent.html",
       "name": "PlayerTrackEntityEvent",
       "source": "paper"
     },
@@ -10473,7 +10473,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerTradeEvent.html",
       "javadoc": "Called when a player trades with a villager or wandering trader",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerTradeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerTradeEvent.html",
       "name": "PlayerTradeEvent",
       "source": "paper"
     },
@@ -10559,7 +10559,7 @@
       },
       "href": "io/papermc/paper/event/player/PlayerUntrackEntityEvent.html",
       "javadoc": "Is called when a Player untracks an Entity. Adding or removing entities from the world at the point in time this event is called is completely unsupported and should be avoided.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PlayerUntrackEntityEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PlayerUntrackEntityEvent.html",
       "name": "PlayerUntrackEntityEvent",
       "source": "paper"
     },
@@ -10588,7 +10588,7 @@
       },
       "href": "com/destroystokyo/paper/event/player/PlayerUseUnknownEntityEvent.html",
       "javadoc": "Represents an event that is called when a player clicks an unknown entity. Useful for plugins dealing with virtual entities (entities that aren't actually spawned on the server). This event may be called multiple times per interaction with different interaction hands and with or without the clicked position.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/player/PlayerUseUnknownEntityEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/player/PlayerUseUnknownEntityEvent.html",
       "name": "PlayerUseUnknownEntityEvent",
       "source": "paper"
     },
@@ -10826,7 +10826,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/PreCreatureSpawnEvent.html",
       "javadoc": "WARNING: This event only fires for a limited number of cases, and not for every case that CreatureSpawnEvent does. You should still listen to CreatureSpawnEvent as a backup, and only use this event as an \"enhancement\". The intent of this event is to improve server performance, so it fires even if the spawning might fail later, for example when the entity would be unable to spawn due to limited space or lighting. Currently: NATURAL and SPAWNER based reasons. Also, Plugins that replace Entity Registrations with their own custom entities might not fire this event.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/PreCreatureSpawnEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/PreCreatureSpawnEvent.html",
       "name": "PreCreatureSpawnEvent",
       "source": "paper"
     },
@@ -10886,7 +10886,7 @@
       },
       "href": "com/destroystokyo/paper/event/profile/PreFillProfileEvent.html",
       "javadoc": "Fired when the server is requesting to fill in properties of an incomplete profile, such as textures. Allows plugins to pre-populate cached properties and avoid a call to the Mojang API",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/profile/PreFillProfileEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/profile/PreFillProfileEvent.html",
       "name": "PreFillProfileEvent",
       "source": "paper"
     },
@@ -10916,7 +10916,7 @@
       },
       "href": "com/destroystokyo/paper/event/profile/PreLookupProfileEvent.html",
       "javadoc": "Allows a plugin to intercept a Profile Lookup for a Profile by name At the point of event fire, the UUID and properties are unset. If a plugin sets the UUID, and optionally the properties, the API call to look up the profile may be skipped. No guarantees are made about thread execution context for this event. If you need to know, check Event.isAsynchronous()",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/profile/PreLookupProfileEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/profile/PreLookupProfileEvent.html",
       "name": "PreLookupProfileEvent",
       "source": "paper"
     },
@@ -10979,7 +10979,7 @@
       },
       "href": "com/destroystokyo/paper/event/inventory/PrepareGrindstoneEvent.html",
       "javadoc": "Called when an item is put in a slot for grinding in a Grindstone",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/inventory/PrepareGrindstoneEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/inventory/PrepareGrindstoneEvent.html",
       "name": "PrepareGrindstoneEvent",
       "source": "paper"
     },
@@ -11130,7 +11130,7 @@
       },
       "href": "com/destroystokyo/paper/event/inventory/PrepareResultEvent.html",
       "javadoc": "Called when an item is put in an inventory containing a result slot",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/inventory/PrepareResultEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/inventory/PrepareResultEvent.html",
       "name": "PrepareResultEvent",
       "source": "paper"
     },
@@ -11190,7 +11190,7 @@
       },
       "href": "io/papermc/paper/event/player/PrePlayerAttackEntityEvent.html",
       "javadoc": "Called when the player tries to attack an entity. This occurs before any of the damage logic, so cancelling this event will prevent any sort of sounds from being played when attacking. This event will fire as cancelled for certain entities, with willAttack() being false to indicate that this entity will not actually be attacked. Note: there may be other factors (invulnerability, etc.) that will prevent this entity from being attacked that this event will not cover",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/player/PrePlayerAttackEntityEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/player/PrePlayerAttackEntityEvent.html",
       "name": "PrePlayerAttackEntityEvent",
       "source": "paper"
     },
@@ -11220,7 +11220,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/PreSpawnerSpawnEvent.html",
       "javadoc": "Called before an entity is spawned into a world by a spawner. This only includes the spawner's location and not the full BlockState snapshot for performance reasons. If you really need it you have to get the spawner yourself.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/PreSpawnerSpawnEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/PreSpawnerSpawnEvent.html",
       "name": "PreSpawnerSpawnEvent",
       "source": "paper"
     },
@@ -11249,7 +11249,7 @@
       },
       "href": "com/destroystokyo/paper/event/profile/ProfileWhitelistVerifyEvent.html",
       "javadoc": "Fires when the server needs to verify if a player is whitelisted. Plugins may override/control the servers whitelist with this event, and dynamically change the kick message.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/profile/ProfileWhitelistVerifyEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/profile/ProfileWhitelistVerifyEvent.html",
       "name": "ProfileWhitelistVerifyEvent",
       "source": "paper"
     },
@@ -11283,7 +11283,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/ProjectileCollideEvent.html",
       "javadoc": "Called when a projectile collides with an entity This event is called before EntityDamageByEntityEvent, and cancelling it will allow the projectile to continue flying",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/ProjectileCollideEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/ProjectileCollideEvent.html",
       "name": "ProjectileCollideEvent",
       "source": "paper"
     },
@@ -11371,7 +11371,7 @@
       },
       "href": "io/papermc/paper/event/entity/PufferFishStateChangeEvent.html",
       "javadoc": "Called just before a PufferFish inflates or deflates.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/PufferFishStateChangeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/PufferFishStateChangeEvent.html",
       "name": "PufferFishStateChangeEvent",
       "source": "paper"
     },
@@ -11547,7 +11547,7 @@
       },
       "href": "io/papermc/paper/threadedregions/RegionizedServerInitEvent.html",
       "javadoc": "This event is called after the server is initialised but before the server begins ticking regions in parallel. Plugins may use this as a hook to run post initialisation logic without worrying about the possibility that regions are ticking in parallel.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/threadedregions/RegionizedServerInitEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/threadedregions/RegionizedServerInitEvent.html",
       "name": "RegionizedServerInitEvent",
       "source": "paper"
     },
@@ -11576,7 +11576,7 @@
       },
       "href": "io/papermc/paper/registry/event/RegistryComposeEvent.html",
       "javadoc": "Event object for RegistryEventProvider.compose(). This event is fired after a registry is loaded with its normal values. It provides a way for plugins to add new objects to the registry.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/registry/event/RegistryComposeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/registry/event/RegistryComposeEvent.html",
       "name": "RegistryComposeEvent",
       "source": "paper"
     },
@@ -11608,7 +11608,7 @@
       },
       "href": "io/papermc/paper/registry/event/RegistryEntryAddEvent.html",
       "javadoc": "Event object for RegistryEventProvider.entryAdd(). This event is fired right before a specific entry is registered in/added to registry. It provides a way for plugins to modify parts of this entry.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/registry/event/RegistryEntryAddEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/registry/event/RegistryEntryAddEvent.html",
       "name": "RegistryEntryAddEvent",
       "source": "paper"
     },
@@ -11635,7 +11635,7 @@
       },
       "href": "io/papermc/paper/registry/event/RegistryEvent.html",
       "javadoc": "Base type for all registry events.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/registry/event/RegistryEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/registry/event/RegistryEvent.html",
       "name": "RegistryEvent",
       "source": "paper"
     },
@@ -11839,7 +11839,7 @@
       },
       "href": "com/destroystokyo/paper/event/server/ServerExceptionEvent.html",
       "javadoc": "Called whenever an exception is thrown in a recoverable section of the server.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/server/ServerExceptionEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/server/ServerExceptionEvent.html",
       "name": "ServerExceptionEvent",
       "source": "paper"
     },
@@ -11930,7 +11930,7 @@
       },
       "href": "io/papermc/paper/event/server/ServerResourcesReloadedEvent.html",
       "javadoc": "Called when resources such as datapacks are reloaded (e.g. /minecraft:reload) Intended for use to re-register custom recipes, advancements that may be lost during a reload like this.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/server/ServerResourcesReloadedEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/server/ServerResourcesReloadedEvent.html",
       "name": "ServerResourcesReloadedEvent",
       "source": "paper"
     },
@@ -11959,7 +11959,7 @@
       },
       "href": "com/destroystokyo/paper/event/server/ServerTickEndEvent.html",
       "javadoc": "Called when the server has finished ticking the main loop",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/server/ServerTickEndEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/server/ServerTickEndEvent.html",
       "name": "ServerTickEndEvent",
       "source": "paper"
     },
@@ -11987,7 +11987,7 @@
         ]
       },
       "href": "com/destroystokyo/paper/event/server/ServerTickStartEvent.html",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/server/ServerTickStartEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/server/ServerTickStartEvent.html",
       "name": "ServerTickStartEvent",
       "source": "paper"
     },
@@ -12161,7 +12161,7 @@
       },
       "href": "io/papermc/paper/event/entity/ShulkerDuplicateEvent.html",
       "javadoc": "Fired when a shulker duplicates itself by spawning a new shulker. The event is fired prior to the newly created shulker, accessible via getEntity(), being added to the world.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/ShulkerDuplicateEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/ShulkerDuplicateEvent.html",
       "name": "ShulkerDuplicateEvent",
       "source": "paper"
     },
@@ -12219,7 +12219,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/SkeletonHorseTrapEvent.html",
       "javadoc": "Event called when a player gets close to a skeleton horse and triggers the lightning trap",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/SkeletonHorseTrapEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/SkeletonHorseTrapEvent.html",
       "name": "SkeletonHorseTrapEvent",
       "source": "paper"
     },
@@ -12247,7 +12247,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/SlimeChangeDirectionEvent.html",
       "javadoc": "Fired when a Slime decides to change its facing direction. This event does not fire for the entity's actual movement. Only when it is choosing to change direction.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/SlimeChangeDirectionEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/SlimeChangeDirectionEvent.html",
       "name": "SlimeChangeDirectionEvent",
       "source": "paper"
     },
@@ -12276,7 +12276,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/SlimePathfindEvent.html",
       "javadoc": "Fired when a Slime decides to start pathfinding. This event does not fire for the entity's actual movement. Only when it is choosing to start moving.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/SlimePathfindEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/SlimePathfindEvent.html",
       "name": "SlimePathfindEvent",
       "source": "paper"
     },
@@ -12337,7 +12337,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/SlimeSwimEvent.html",
       "javadoc": "Fired when a Slime decides to start jumping while swimming in water/lava. This event does not fire for the entity's actual movement. Only when it is choosing to start jumping.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/SlimeSwimEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/SlimeSwimEvent.html",
       "name": "SlimeSwimEvent",
       "source": "paper"
     },
@@ -12366,7 +12366,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/SlimeTargetLivingEntityEvent.html",
       "javadoc": "Fired when a Slime decides to change direction to target a LivingEntity. This event does not fire for the entity's actual movement. Only when it is choosing to start moving.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/SlimeTargetLivingEntityEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/SlimeTargetLivingEntityEvent.html",
       "name": "SlimeTargetLivingEntityEvent",
       "source": "paper"
     },
@@ -12395,7 +12395,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/SlimeWanderEvent.html",
       "javadoc": "Fired when a Slime decides to start wandering. This event does not fire for the entity's actual movement. Only when it is choosing to start moving.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/SlimeWanderEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/SlimeWanderEvent.html",
       "name": "SlimeWanderEvent",
       "source": "paper"
     },
@@ -12595,7 +12595,7 @@
       },
       "href": "io/papermc/paper/event/world/StructuresLocateEvent.html",
       "javadoc": "Called before a set of configured structures is located. This happens when: The /locate command is used. An Eye of Ender is used. An Explorer/Treasure Map is activated. A dolphin swims to a treasure location. A trade is done with a villager for a map. World.locateNearestStructure(Location, StructureType, int, boolean) is invoked. World.locateNearestStructure(Location, Structure, int, boolean) is invoked.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/world/StructuresLocateEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/world/StructuresLocateEvent.html",
       "name": "StructuresLocateEvent",
       "source": "paper"
     },
@@ -12620,7 +12620,7 @@
       },
       "href": "io/papermc/paper/event/entity/SulfurCubeSwallowItemEvent.html",
       "javadoc": "Called when a SulfurCube swallows an item. If the ItemStack is modified, the SulfurCube will swallow the new item and not remove the original one from the player's inventory. If the event is cancelled, the SulfurCube will not swallow the item, and it will not be removed from the player's inventory.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/SulfurCubeSwallowItemEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/SulfurCubeSwallowItemEvent.html",
       "name": "SulfurCubeSwallowItemEvent",
       "source": "paper"
     },
@@ -12682,7 +12682,7 @@
       },
       "href": "io/papermc/paper/event/entity/TameableDeathMessageEvent.html",
       "javadoc": "Called when a Tameable dies and sends a death message.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/TameableDeathMessageEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/TameableDeathMessageEvent.html",
       "name": "TameableDeathMessageEvent",
       "source": "paper"
     },
@@ -12710,7 +12710,7 @@
       },
       "href": "io/papermc/paper/event/block/TargetHitEvent.html",
       "javadoc": "Called when a Target Block is hit by a projectile. Cancelling this event will stop the Target from emitting a redstone signal, and in the case that the shooter is a player, will stop them from receiving advancement criteria.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/block/TargetHitEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/block/TargetHitEvent.html",
       "name": "TargetHitEvent",
       "source": "paper"
     },
@@ -12737,7 +12737,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/ThrownEggHatchEvent.html",
       "javadoc": "Called when a thrown egg might hatch. This event fires for all thrown eggs that may hatch, players, dispensers, etc.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/ThrownEggHatchEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/ThrownEggHatchEvent.html",
       "name": "ThrownEggHatchEvent",
       "source": "paper"
     },
@@ -12830,7 +12830,7 @@
       },
       "href": "com/destroystokyo/paper/event/block/TNTPrimeEvent.html",
       "javadoc": "Called when TNT block is about to turn into TNTPrimed Cancelling it won't turn TNT into TNTPrimed and leaves the TNT block as-is",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/block/TNTPrimeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/block/TNTPrimeEvent.html",
       "name": "TNTPrimeEvent",
       "source": "paper"
     },
@@ -12948,7 +12948,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/TurtleGoHomeEvent.html",
       "javadoc": "Fired when a Turtle decides to go home",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/TurtleGoHomeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/TurtleGoHomeEvent.html",
       "name": "TurtleGoHomeEvent",
       "source": "paper"
     },
@@ -12978,7 +12978,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/TurtleLayEggEvent.html",
       "javadoc": "Fired when a Turtle lays eggs",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/TurtleLayEggEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/TurtleLayEggEvent.html",
       "name": "TurtleLayEggEvent",
       "source": "paper"
     },
@@ -13004,7 +13004,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/TurtleStartDiggingEvent.html",
       "javadoc": "Fired when a Turtle starts digging to lay eggs",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/TurtleStartDiggingEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/TurtleStartDiggingEvent.html",
       "name": "TurtleStartDiggingEvent",
       "source": "paper"
     },
@@ -13035,7 +13035,7 @@
       },
       "href": "io/papermc/paper/event/packet/UncheckedSignChangeEvent.html",
       "javadoc": "Called when a client attempts to modify a sign, but the location at which the sign should be edited has not yet been checked for the existence of a real sign. Cancelling this event will prevent further processing of the sign change, but needs further handling by the plugin as the client's local world might be in an inconsistent state.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/packet/UncheckedSignChangeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/packet/UncheckedSignChangeEvent.html",
       "name": "UncheckedSignChangeEvent",
       "source": "paper"
     },
@@ -13063,7 +13063,7 @@
       },
       "href": "io/papermc/paper/event/block/VaultChangeStateEvent.html",
       "javadoc": "Called when a vault block changes state.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/block/VaultChangeStateEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/block/VaultChangeStateEvent.html",
       "name": "VaultChangeStateEvent",
       "source": "paper"
     },
@@ -13535,7 +13535,7 @@
       },
       "href": "io/papermc/paper/event/entity/WardenAngerChangeEvent.html",
       "javadoc": "Called when a Warden's anger level has changed due to another entity. If the event is cancelled, the warden's anger level will not change.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/WardenAngerChangeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/WardenAngerChangeEvent.html",
       "name": "WardenAngerChangeEvent",
       "source": "paper"
     },
@@ -13564,7 +13564,7 @@
       },
       "href": "io/papermc/paper/event/entity/WaterBottleSplashEvent.html",
       "javadoc": "Called when a splash water potion \"splashes\" and affects different entities in different ways.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/entity/WaterBottleSplashEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/entity/WaterBottleSplashEvent.html",
       "name": "WaterBottleSplashEvent",
       "source": "paper"
     },
@@ -13653,7 +13653,7 @@
       },
       "href": "io/papermc/paper/event/server/WhitelistStateUpdateEvent.html",
       "javadoc": "This event gets called when the whitelist status of a player is changed",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/server/WhitelistStateUpdateEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/server/WhitelistStateUpdateEvent.html",
       "name": "WhitelistStateUpdateEvent",
       "source": "paper"
     },
@@ -13683,7 +13683,7 @@
       },
       "href": "com/destroystokyo/paper/event/server/WhitelistToggleEvent.html",
       "javadoc": "This event is fired when whitelist is toggled",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/server/WhitelistToggleEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/server/WhitelistToggleEvent.html",
       "name": "WhitelistToggleEvent",
       "source": "paper"
     },
@@ -13711,7 +13711,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/WitchConsumePotionEvent.html",
       "javadoc": "Fired when a witch consumes the potion in their hand to buff themselves.",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/WitchConsumePotionEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/WitchConsumePotionEvent.html",
       "name": "WitchConsumePotionEvent",
       "source": "paper"
     },
@@ -13737,7 +13737,7 @@
         ]
       },
       "href": "com/destroystokyo/paper/event/entity/WitchReadyPotionEvent.html",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/WitchReadyPotionEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/WitchReadyPotionEvent.html",
       "name": "WitchReadyPotionEvent",
       "source": "paper"
     },
@@ -13764,7 +13764,7 @@
       },
       "href": "com/destroystokyo/paper/event/entity/WitchThrowPotionEvent.html",
       "javadoc": "Fired when a witch throws a potion at a player",
-      "link": "https://jd.papermc.io/paper/26.2/com/destroystokyo/paper/event/entity/WitchThrowPotionEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/com/destroystokyo/paper/event/entity/WitchThrowPotionEvent.html",
       "name": "WitchThrowPotionEvent",
       "source": "paper"
     },
@@ -13793,7 +13793,7 @@
       },
       "href": "io/papermc/paper/event/world/border/WorldBorderBoundsChangeEvent.html",
       "javadoc": "Called when a world border changes its bounds, either over time, or instantly.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/world/border/WorldBorderBoundsChangeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/world/border/WorldBorderBoundsChangeEvent.html",
       "name": "WorldBorderBoundsChangeEvent",
       "source": "paper"
     },
@@ -13822,7 +13822,7 @@
       },
       "href": "io/papermc/paper/event/world/border/WorldBorderBoundsChangeFinishEvent.html",
       "javadoc": "Called when a moving world border has finished its move.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/world/border/WorldBorderBoundsChangeFinishEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/world/border/WorldBorderBoundsChangeFinishEvent.html",
       "name": "WorldBorderBoundsChangeFinishEvent",
       "source": "paper"
     },
@@ -13849,7 +13849,7 @@
       },
       "href": "io/papermc/paper/event/world/border/WorldBorderCenterChangeEvent.html",
       "javadoc": "Called when a world border's center is changed.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/world/border/WorldBorderCenterChangeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/world/border/WorldBorderCenterChangeEvent.html",
       "name": "WorldBorderCenterChangeEvent",
       "source": "paper"
     },
@@ -13878,7 +13878,7 @@
       },
       "abstract": true,
       "href": "io/papermc/paper/event/world/border/WorldBorderEvent.html",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/world/border/WorldBorderEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/world/border/WorldBorderEvent.html",
       "name": "WorldBorderEvent",
       "source": "paper"
     },
@@ -13904,7 +13904,7 @@
       },
       "href": "io/papermc/paper/event/world/WorldDifficultyChangeEvent.html",
       "javadoc": "Called when a world's difficulty is changed, either by command or by api. If the world is in hardcore the resulting difficulty will always be Difficulty.HARD",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/world/WorldDifficultyChangeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/world/WorldDifficultyChangeEvent.html",
       "name": "WorldDifficultyChangeEvent",
       "source": "paper"
     },
@@ -13961,7 +13961,7 @@
       },
       "href": "io/papermc/paper/event/world/WorldGameRuleChangeEvent.html",
       "javadoc": "Called when a world's gamerule is changed, either by command, world options menu, or by api.",
-      "link": "https://jd.papermc.io/paper/26.2/io/papermc/paper/event/world/WorldGameRuleChangeEvent.html",
+      "link": "https://spigot-javadoc.s7a.dev/paper/26.2/io/papermc/paper/event/world/WorldGameRuleChangeEvent.html",
       "name": "WorldGameRuleChangeEvent",
       "source": "paper"
     },
