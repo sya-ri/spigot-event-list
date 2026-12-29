@@ -6,6 +6,7 @@ workflows:
     '.github/workflows/check.yml':
         - 'actions/checkout@v7.0.1'
         - 'jdx/mise-action@v5.8.0'
+    '.github/workflows/deploy-worker.yml': []
     '.github/workflows/update-event-list.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/upload-artifact@v7.0.2'
